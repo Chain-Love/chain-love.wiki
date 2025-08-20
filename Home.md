@@ -1,5 +1,3 @@
-# Chain Service Providers Database Wiki
-
 ## What is this repository?
 
 This repository documents blockchain service providers (RPCs, wallets, explorers, analytics, bridges, etc.) in a structured way. The goal is to build a **clean, comparable dataset** that developers and researchers can rely on.
