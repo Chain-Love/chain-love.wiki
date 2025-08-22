@@ -87,7 +87,6 @@ Chains the bridge connects **to/from** (exclude the `chain` column value).
 
 **Tips**:
 * Use common aliases (e.g., `mainnet`, `sepolia`).
-* **Do not include** the `chain` value.
 * Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ### `availableApis`
