@@ -43,3 +43,44 @@ Marks whether a provider is featured.
 
 **Tips**:
 * Default is `FALSE` unless explicitly approved.
+
+## `provider`
+
+Display name of the service provider.
+
+**Blank**: No
+
+**Format**: text
+
+**Examples**: `Dune Analytics`, `Messari`
+
+**Tips**:
+* Use official name.
+* Same name across networks.
+
+## `chain`
+
+Service target chain/scope.
+
+**Blank**: No
+
+**Format**: text
+
+**Examples**: `mainnet`, `testnet`
+
+**Tips**:
+* Use common names like `mainnet`, `testnet`, `sepolia`.
+* Default to `mainnet`/`testnet` unless a chain name (e.g., `sepolia`) is more specific or widely used.
+
+## `price`
+
+Pricing model.
+
+**Blank**: Yes
+
+**Format**: text
+
+**Examples**: `$0`, `$X/month`, `Custom`
+
+**Tips**:
+
