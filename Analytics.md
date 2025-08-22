@@ -14,8 +14,8 @@ Lists analytics providers that publish dashboards or APIs for chain metrics (e.g
 ## Example
 
 ```csv
-slug,provider,perChain,dataSources,hasDashboard,supportsAPI,price,starred,actionButtons
-dune-mainnet,Dune Analytics,mainnet,"[\"Transactions\",\"Gas Usage\"]",TRUE,TRUE,$0,FALSE,"[{\"label\":\"Dashboard\",\"url\":\"https://dune.com/ethereum\",\"type\":\"external\"}]"
+slug,provider,chain,dataSources,hasDashboard,availableApis,price,starred,actionButtons
+dune-mainnet,Dune Analytics,mainnet,"[\"Transactions\",\"Gas Usage\"]",TRUE,[],$0,FALSE,"[{\"label\":\"Dashboard\",\"url\":\"https://dune.com/ethereum\",\"type\":\"external\"}]"
 ```
 
 ## Columns
