@@ -22,15 +22,15 @@ dune-mainnet,Dune Analytics,mainnet,"[\"Transactions\",\"Gas Usage\"]",TRUE,[],$
 
 ### `slug`
 
-Refer to [Common Columns](Common%20Columns.md).
+Refer to [Common Columns](Common-Columns#slug).
 
 ### `provider`
 
-Refer to [Common Columns](Common%20Columns.md).
+Refer to [Common Columns](Common-Columns#provider).
 
 ### `chain`
 
-Refer to [Common Columns](Common%20Columns.md).
+Refer to [Common Columns](Common-Columns#chain).
 
 ### `dataSources`
 
@@ -43,7 +43,7 @@ List the main types of metrics the provider offers.
 **Examples**: `["Transactions","Active Users","Token Price"]`
 
 **Tips**:
-* Use short, standard names (e.g., `Transactions, TVL).
+* Use short, standard names (e.g., `Transactions`, `TVL`).
 * Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ### `hasDashboard`
@@ -69,8 +69,8 @@ APIs available.
 
 ### `starred`
 
-See [Common Columns](Common%20Columns.md).
+See [Common Columns](Common-Columns#starred).
 
 ### `actionButtons`
 
-See [Common Columns](Common%20Columns.md).
+See [Common Columns](Common-Columns#actionButtons).
