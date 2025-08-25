@@ -2,8 +2,12 @@ These rules apply across all categories and columns. Avoid repeating them inside
 
 ## General Recommendations
 
-* Avoid marketing language: use factual, concise wording.
-* Keep consistency across networks and categories, use the same name everywhere.
+* General consideration when filling the columns for the entity should be "would it be useful for me as a developer to know about this particular feature?".
+* Repeat as much as possible. Check previous records to ensure consistency in the entry naming. For example, if in the file we have "IP protection" as one of the security features - keep it named the same across the entire database.
+* Use the "providers" folder for references. If your provider exist on multiple networks - add it to the "providers" folder to be reused in the "networks" folder.
+* For adding new columns and providers category please create an issue in the repository.
+* For most columns the Markdown is supported - can be useful when it is necessary to provide specific links in the text.
+* Avoid duplicating information in the columns as much as possible.
 
 ## Booleans
 
@@ -11,4 +15,4 @@ These rules apply across all categories and columns. Avoid repeating them inside
 
 ## JSON columns
 
-- Always validate JSON with [jsonformatter.org](https://jsonformatter.org/).
+* Always validate JSON with [jsonformatter.org](https://jsonformatter.org/).
