@@ -1,6 +1,6 @@
 ## How to use provider references
 
-* In any network CSV (e.g., `networks/<chain>/rpc.csv`, `networks/<chain>/wallet.csv`, etc.), set the provider cell to a reference:
+In any network CSV (e.g., `networks/<chain>/rpc.csv`, `networks/<chain>/wallet.csv`, etc.), set the provider cell to a reference:
 
 ```
 !provider:<provider-slug>
@@ -22,7 +22,7 @@ To deduplicate provider data and keep it consistent across networks. You keep re
 When the script processes a network row with `!provider:...`, it merges data from the provider row (same category) into that network row with these rules:
 
 * **Never copied**: slug
-* **Always copied**: provider (your !provider:slug is replaced with the provider’s human-readable name/value.)
+* **Always copied**: provider (your `!provider:slug` is replaced with the provider’s human-readable name.)
 * **Everything else**:
   * If your network cell is blank, it inherits the provider’s value (if the provider has that column).
   * If your network cell is non-blank, your value wins and is kept "as is".
