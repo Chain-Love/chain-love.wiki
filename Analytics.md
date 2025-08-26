@@ -44,7 +44,6 @@ List the main types of metrics the provider offers.
 
 **Tips**:
 * Use short, standard names (e.g., `Transactions`, `TVL`).
-* Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ### `hasDashboard`
 
@@ -52,7 +51,7 @@ Dashboards exist and are accessible.
 
 **Blank**: No
 
-**Format**: TRUE/FALSE (uppercase)
+**Format**: TRUE/FALSE
 
 **Examples**: `TRUE`, `FALSE`
 
@@ -62,10 +61,11 @@ APIs available.
 
 **Format**: JSON list
 
-**Examples**: TODO
+**Examples**: `["REST"]`
 
-**Tips**:
-* Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
+### `price`
+
+See [Common Columns](Common-Columns#price).
 
 ### `starred`
 

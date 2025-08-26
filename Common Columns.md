@@ -29,7 +29,6 @@ Links to useful resources (website, docs, dashboards).
 * Type = `external` (only Chain.Love uses `internal`).
 * **Public** endpoints - `Send Requests` button with direct link.
 * **Enterprise** provers - `Contact Sales` button with contact form link.
-* Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ## `starred`
 

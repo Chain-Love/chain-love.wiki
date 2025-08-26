@@ -54,7 +54,7 @@ Whether core implementation is open source.
 
 **Blank**: No
 
-**Format**: TRUE/FALSE (uppercase)
+**Format**: TRUE/FALSE
 
 **Tips**:
 * `TRUE` only if **all core components** are public.
@@ -73,7 +73,6 @@ Official support channels.
 * Lowercase names.
 * Include only **official** channels.
 * Markdown links allowed.
-* Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ### `supportedChains`
 
@@ -87,7 +86,6 @@ Chains the bridge connects **to/from** (exclude the `chain` column value).
 
 **Tips**:
 * Use common aliases (e.g., `mainnet`, `sepolia`).
-* Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ### `availableApis`
 
@@ -101,7 +99,6 @@ Public APIs/endpoints.
 
 **Tips**:
 * List **official/recommended** APIs only.
-* Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ### `monitoringAndAnalytics`
 
@@ -115,8 +112,6 @@ Built‑in observability.
 
 **Tips**:
 * Use recognizable feature names.
-* Reuse existing wording.
-* Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ### `additionalFeatures`
 
@@ -129,10 +124,7 @@ Extras beyond core bridging.
 **Examples**: `["Fast exits","Gasless claims","Refunds"]`
 
 **Tips**:
-* Use short, standard terms.
-* Avoid marketing language.
 * Don’t duplicate other columns.
-* Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ### `assetTypes`
 
@@ -146,7 +138,6 @@ Supported asset categories.
 
 **Tips**:
 * Use canonical names.
-* Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ### `txSpeedSla`
 
@@ -184,7 +175,7 @@ Economic security present (e.g., insurance).
 
 **Blank**: No
 
-**Format**: TRUE/FALSE (uppercase)
+**Format**: TRUE/FALSE
 
 **Examples**: `TRUE`, `FALSE`
 
@@ -213,7 +204,6 @@ Security audits.
 
 **Tips**:
 * Prefer `Auditor (Mon YYYY)`.
-* Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ### `decentralizationModel`
 
@@ -238,7 +228,6 @@ Official SDK languages.
 **Tips**:
 * List **language names**, not package names.
 * Include **official/maintained** SDKs only.
-* Validate JSON (e.g., at [jsonformatter.org](https://jsonformatter.org/)).
 
 ### `starred`
 
