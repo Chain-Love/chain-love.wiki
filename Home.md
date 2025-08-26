@@ -14,8 +14,12 @@ Each service type has its own table with predefined columns. Contributors should
 
 ## Navigation
 
+### General Guides
 * [Style Guide](Style-Guide)
+* [Provider References](Provider-References)
 * [Common Columns](Common-Columns)
+
+### Tables
 * [Analytics](Analytics)
 * [Bridge](Bridge)
 * [DevTool](DevTool)
