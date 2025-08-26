@@ -1,0 +1,134 @@
+## Purpose
+
+Lists block explorers for this chain (Etherscan/Blockscout family or custom).
+
+## Storage path
+
+`networks/<network_name>/explorer.csv`
+
+## When to add
+
+* Explorer is **chain-specific** and publicly reachable.
+* API/docs exist or UI is stable.
+
+## Example
+
+```csv
+slug,provider,chain,technology,monitoringAndAnalytics,additionalFeatures,api,sdk,searchCapabilities,smartContractsVerifications,fullHistory,pricing,starred,actionButtons
+etherscan-mainnet,Etherscan,mainnet,Custom,"["Network Metrics","Gas Tracker"]","["Labels","Alerts"]","["REST"]","[]","["Address","Transaction Hash","Block","Token"]",TRUE,TRUE,"Free",FALSE,"[{"label":"Website","url":"https://etherscan.io/","type":"external"}]"
+```
+
+## Columns
+
+### `slug`
+
+Refer to [Common Columns](Common-Columns#slug).
+
+### `provider`
+
+Refer to [Common Columns](Common-Columns#provider).
+
+### `chain`
+
+Refer to [Common Columns](Common-Columns#chain).
+
+### `technology`
+
+Explorer tech/product family.
+
+**Blank**: Yes
+
+**Format**: text
+
+**Examples**: `Etherscan`, `Blockscout`, `Custom`
+
+**Tips**:
+* Use `Custom` if technology is unknown or specific to this chain.
+
+### `monitoringAndAnalytics`
+
+Built-in observability features.
+
+**Blank**: Yes
+
+**Format**: JSON list
+
+**Examples**: `["Accounts","Transactions","Gas Tracker"]`
+
+### `additionalFeatures`
+
+Notable extra features.
+
+**Blank**: Yes
+
+**Format**: JSON list
+
+**Examples**: `["Token Tracker","Labels","Alerts","NFT Explorer"]`
+
+### `api`
+
+Public API types.
+
+**Blank**: Yes
+
+**Format**: JSON list
+
+**Examples**: `["REST","GraphQL","WebSocket"]`
+
+### `sdk`
+
+Official SDK languages.
+
+**Blank**: Yes
+
+**Format**: JSON list
+
+**Examples**: `["JavaScript","Python"]`
+
+### `searchCapabilities`
+
+Searchable entities.
+
+**Blank**: Yes
+
+**Format**: JSON list
+
+**Examples**: `["Address","Transaction Hash","Block","Token","Contract"]`
+
+### `smartContractsVerifications`
+
+Source‑code verification support.
+
+**Blank**: No
+
+**Format**: TRUE/FALSE
+
+**Examples**: `TRUE`, `FALSE`
+
+### `fullHistory`
+
+History from genesis is available and browsable.
+
+**Blank**: No
+
+**Format**: TRUE/FALSE
+
+**Examples**: `TRUE`, `FALSE`
+
+### `pricing`
+
+Access tier for advanced APIs.
+
+**Blank**: Yes
+
+**Format**: text
+
+**Examples**: `Free`, `$100/mo`
+
+### `starred`
+
+Refer to [Common Columns](Common-Columns#starred).
+
+### `actionButtons`
+
+See [Common Columns](Common-Columns#actionButtons).
