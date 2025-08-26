@@ -28,16 +28,7 @@ Refer to [Common Columns](Common-Columns#provider).
 
 ### `plan`
 
-Plan/tier.
-
-**Blank**: No
-
-**Format**: text
-
-**Examples**: `Free`, `Pay-As-You-Go`, `Enterprise`, `Dedicated`
-
-**Tips**:
-* Pick from example plans; if none match, choose closest or submit issue/PR.
+Refer to [Common Columns](Common-Columns#plan).
 
 ### `nodeType`
 
@@ -129,13 +120,19 @@ Stated maximum lag in blocks.
 
 **Examples:** `100`, `200`
 
+### `supportSla`
+
+Stated support commitment.
+
+**Blank:** Yes
+
+**Format:** text
+
+**Examples:** `24h response`, `1h response`
+
 ### `trial`
 
-Trial available.  
-
-**Blank:** False
-
-**Format:** TRUE/FALSE
+Refer to [Common Columns](Common-Columns#trial).
 
 ### `availableApis`
 
@@ -199,6 +196,9 @@ Hosting regions.
 ### `verifiedUptime`, `verifiedLatency`, `verifiedBlocksBehindAvg`
 
 Reserved for future use. Leave them blank.
+
+### `starred`
+Refer to [Common Columns](Common-Columns#starred).
 
 ### `actionButtons`
 

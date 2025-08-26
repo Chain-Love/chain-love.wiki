@@ -86,3 +86,25 @@ Pricing model.
 * Write $0 for free access.
 * Write "Subscription-based" if pricing is by subscription.
 * Keep it short.
+
+### `plan`
+
+Plan/tier.
+
+**Blank**: No
+
+**Format**: text
+
+**Examples**: `Free`, `Pay-As-You-Go`, `Enterprise`, `Dedicated`
+
+**Tips**:
+* Pick from example plans; if none match, choose closest or submit issue/PR.
+
+### `trial`
+
+Trial available.  
+
+**Blank:** False
+
+**Format:** TRUE/FALSE
+
