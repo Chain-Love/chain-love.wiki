@@ -15,7 +15,7 @@ Lists official/community **testnet** faucets for this chain.
 
 ```csv
 slug,provider,chain,requiresLogin,hasCaptcha,requiredMainnetBalance,price,dripLimitAmount,dripLimitPeriod,additionalNotes,starred,actionButtons
-quicknode-sepolia-faucet,!provider:quicknode-faucet,sepolia,,,,,,,,,"[""[Get ETH](https://faucet.quicknode.com/arbitrum/sepolia)""]"
+polygon-official-amoy-faucet,Polygon,amoy,FALSE,TRUE,null,0,0.2 AMOY,24h,"[""Official Polygon faucet (Amoy)""]",FALSE,"[""[Get POL](https://faucet.polygon.technology/)""]"
 ```
 
 ### `slug`

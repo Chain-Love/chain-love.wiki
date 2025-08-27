@@ -14,7 +14,7 @@ Lists managed indexing/query platforms that support this chain (deploy/query sub
 ## Example
 ```csv
 slug,provider,chain,address,technology,plan,trial,accessPrice,queryPrice,starred,availableApis,limitations,securityImprovements,monitoringAndAnalytics,regions,additionalFeatures,verifiedUptime,verifiedLatency,verifiedBlocksBehindAvg,actionButtons,uptimeSla,bandwidthSla,blocksBehindSla,supportSla
-chain-love-mainnet-free,!provider:chainlove-free,mainnet,,,,,,,,,,,,,,,,,"[""[Buy](/graph)"", ""[Docs](https://protofire-org.gitbook.io/proteus-shield-docs/blockchains/arbitrum)""]",,,,
+subquery-polygon-free,SubQuery,mainnet,null,Decentralized Data Indexing,Free,FALSE,0,0,FALSE,"[""GraphQL"",""SQL""]","[""Rate limits apply""]","[""Decentralized storage"",""IP Protection""]","[""Data lake logs"",""Usage analytics""]","[""Global""]","[""ETL query stack"",""Decentralized indexing"",""Discord support""]",null,null,null,"[""[Buy](https://subquery.network/indexer)"", ""[Docs](https://subquery.network/doc/indexer/quickstart/quickstart_chains/polygon.html)""]",NULL,NULL,NULL,NULL
 ```
 
 ## Columns

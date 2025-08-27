@@ -15,7 +15,7 @@ Lists block explorers for this chain (Etherscan/Blockscout family or custom).
 
 ```csv
 slug,provider,chain,technology,monitoringAndAnalytics,additionalFeatures,starred,availableApis,sdk,searchCapabilities,smartContractsVerifications,fullHistory,pricing,actionButtons
-arbiscan-one,!provider:arbiscan,one,,,,FALSE,,,,TRUE,TRUE,,"[""[Explorer](https://arbiscan.io/)""]"
+polygonscan-mainnet,Polygonscan,mainnet,Web,"[""Transactions"",""Token transfers"",""Blocks"",""Addresses""]","[""Verified Contracts"",""API access""]",TRUE,"[""REST API""]",[],"[""Search"",""Filter"",""Labels""]",TRUE,TRUE,FREE,"[""[Explorer](https://polygonscan.com/)""]"
 ```
 
 ## Columns

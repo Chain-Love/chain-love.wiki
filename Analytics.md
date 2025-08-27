@@ -15,7 +15,7 @@ Lists analytics providers that publish dashboards or APIs for chain metrics (e.g
 
 ```csv
 slug,provider,chain,dataSources,hasDashboard,availableApis,price,starred,actionButtons
-dune-one,!provider:dune,one,,,,,FALSE,"[""[Dashboard](https://dune.com/datawarlock/arbitrum-economics)""]"
+nansen-polygon,Nansen,polygon,"[""Macro Analytics"", ""Wallet Tracking"", ""Portfolio"", ""On-Chain Activity"", ""Bridge Activity""]",TRUE,[],Subscription-based,FALSE,"[""[Dashboard](https://app.nansen.ai/macro/blockchains?chain=polygon)""]"
 ```
 
 ## Columns

@@ -15,7 +15,7 @@ Lists cross-chain bridges.
 
 ```csv
 slug,provider,chain,technology,openSource,support,starred,availableApis,monitoringAndAnalytics,additionalFeatures,assetTypes,txSpeedSla,throughputSla,price,economicalSecurity,economicalSecurityNote,auditsPerformed,decentralizationModel,sdk,actionButtons,supportedChains
-arbitrum-one,!provider:arbitrum-native,one,,,,TRUE,,,,,,,,,,,,,"[""[Bridge](https://bridge.arbitrum.io/)""]",
+hyperlane-mainnet,Hyperlane,mainnet,Permissionless Cross-Chain Messaging & Token Bridging,TRUE,"[""Discord"",""Twitter"",""Email""]",TRUE,"[""Cross-chain Messaging"",""Token Bridging Warp Routes""]","[""Mailbox System"",""Custom Dashboards""]","[""Modular Security (ISM)"", ""Permissionless Deployment"", ""Multi-VM Support"", ""Interchain Accounts""]","[""ERC-20"", ""ERC-721"", ""Native Tokens"", ""SVM-based Assets""]",,,Gas Fee,TRUE,"""$5B economic security via AVS, Modular Interchain Security Modules (ISM)""","[""Yes""]",Decentralized,"[""TypeScript SDK"",""CLI""]","[""[Bridge](https://hyperlane.xyz)"", ""[Docs](https://docs.hyperlane.xyz/)""]",[]
 ```
 
 ## Columns

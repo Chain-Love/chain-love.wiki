@@ -13,7 +13,7 @@ Lists managed/public RPC endpoints per provider and plan/node type.
 ## Example
 ```csv
 slug,provider,plan,nodeType,chain,accessPrice,queryPrice,uptimeSla,bandwidthSla,blocksBehindSla,starred,trial,availableApis,limitations,securityImprovements,monitoringAndAnalytics,regions,verifiedUptime,verifiedLatency,verifiedBlocksBehindAvg,actionButtons,address
-somnia-mainnet-free,Somnia,Free,Recent-State,mainnet,0,0,null,null,null,TRUE,FALSE,"[""eth"",""web3"",""net""]","[""Rate limits apply""]","[""DDoS Protection"",""IP Protection""]","[""Usage analytics""]","[""Global""]",null,null,null,"[""[Buy](https://www.ankr.com/)"", ""[Docs](https://docs.ankr.com/)""]",
+1rpc-polygon-free,1RPC,Free,Recent-State,mainnet,0,0,null,null,null,FALSE,FALSE,"[""eth"",""web3"",""net""]","[""20k requests daily cap""]","[""Privacy Protected Relays""]",[],"[""Multiple Regions""]",null,null,null,"[""[Buy](https://www.1rpc.io/#pricing)"", ""[Docs](https://docs.1rpc.io/)""]",
 ```
 
 ## Columns

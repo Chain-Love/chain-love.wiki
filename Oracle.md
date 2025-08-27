@@ -14,7 +14,7 @@ Lists oracle providers delivering on‑chain feeds/services for this chain (pric
 
 ```csv
 slug,provider,chain,technology,accessPrice,queryPrice,starred,availableApis,monitoringAndAnalytics,additionalFeatures,dataTypes,decentralizationModel,economicalSecurity,economicalSecurityNote,sdk,auditsPerformed,actionButtons
-chainlink-one,!provider:chainlink,one,,,,TRUE,,,,,,,,,"[""[ARB/USD](https://data.chain.link/feeds/arbitrum/mainnet/arb-usd)"", ""[Docs](https://docs.arbitrum.io/for-devs/oracles/chainlink/)""]"
+chainlink-mainnet,Chainlink,mainnet,Decentralized Oracle Network,0,0,TRUE,"[""Price Feeds"", ""VRF"", ""CCIP""]","[""Dashboard"", ""Uptime Monitoring"", ""Node Stats""]","[""Decentralized data aggregation"", ""cross-chain communication""]","[""Price Feeds"", ""Randomness"", ""Cross-chain Data""]",Decentralized,TRUE,"Uses decentralized oracle nodes, staking, and reputation system","[""JavaScript SDK"", ""Solidity""]","[""Multiple audits by Trail of Bits (2020)"", ""Least Authority (2021)"", ""ConsenSys Diligence; ongoing security reviews""]","[""[POL/USD](https://data.chain.link/streams/pol-usd)"", ""[Docs](https://docs.chain.link/)""]"
 ```
 
 ## Columns

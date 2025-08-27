@@ -15,7 +15,7 @@ Lists developer tools used to build/test/debug on this chain (frameworks, SDKs, 
 
 ```csv
 slug,tag,provider,toolType,price,description,starred,actionButtons
-arbitrum-sdk,"[""TypeScript"",""Bridge SDK""]",!provider:arbitrum-sdk,,,,TRUE,"[""[Docs](https://docs.arbitrum.io/sdk/introduction)""]"
+thirdweb,"[""Smart Contract Development"", ""No-code tools"", ""Account abstraction"", ""Payments"", ""RPC""]",Thirdweb,Tool,0,"Complete Web3 development framework for building, launching, managing dApps",FALSE,"[""[Docs](https://thirdweb.com)""]"
 ```
 
 ## Columns
