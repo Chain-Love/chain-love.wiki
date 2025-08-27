@@ -14,8 +14,8 @@ Lists end‑user wallets (extension, mobile, desktop, hardware) that support thi
 ## Example
 
 ```csv
-slug,provider,openSource,supportedPlatforms,custodial,mfa,msig,hardware,keyExport,native,evm,tendermint,tokensSupport,staking,price,support,audit,languages,starred,actionButtons
-metamask,Metamask,FALSE,"["Chrome","Firefox","Edge","iOS","Android"]",FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,TRUE,FALSE,"["ERC-20","ERC-721","ERC-1155"]",FALSE,$0,"["helpdesk","email"]","[]","["EN","ES"]",FALSE,"[{"label":"Website","url":"https://metamask.io/","type":"external"}]"
+slug,provider,openSource,supportedPlatforms,custodial,mfa,msig,hardware,keyExport,native,evm,tendermint,tokensSupport,staking,price,actionButtons,support,audit,languages,starred
+metamask,ConsenSys,TRUE,"[""Chrome"",""Firefox"",""Edge"",""iOS"",""Android""]",FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,TRUE,FALSE,"[""STT"",""ERC-20"",""ERC-721"",""ERC-1155""]",FALSE,0,"[""[Website](https://metamask.io/)""]","[""email"",""helpdesk""]","[""October 2024 by ConsenSys Diligence""]","[""EN"",""ES"",""FR"",""RU"",""ZH"",""JA""]",TRUE
 ```
 
 ## Columns

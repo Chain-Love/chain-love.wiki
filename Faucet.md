@@ -14,8 +14,8 @@ Lists official/community **testnet** faucets for this chain.
 ## Example
 
 ```csv
-slug,provider,chain,requiresLogin,hasCaptcha,requiresMainnetBalance,price,dripLimitAmount,dripLimitPeriod,additionalNotes,starred,actionButtons
-alchemy-sepolia-faucet,Alchemy,sepolia,TRUE,TRUE,FALSE,$0,0.05 ETH,24h,"Requires GitHub OAuth",FALSE,"[{"label":"Website","url":"https://www.alchemy.com/faucets/ethereum-sepolia","type":"external"}]"
+slug,provider,chain,requiresLogin,hasCaptcha,requiredMainnetBalance,price,dripLimitAmount,dripLimitPeriod,additionalNotes,starred,actionButtons
+quicknode-sepolia-faucet,!provider:quicknode-faucet,sepolia,,,,,,,,,"[""[Get ETH](https://faucet.quicknode.com/arbitrum/sepolia)""]"
 ```
 
 ### `slug`

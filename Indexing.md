@@ -13,8 +13,8 @@ Lists managed indexing/query platforms that support this chain (deploy/query sub
 
 ## Example
 ```csv
-slug,provider,chain,address,technology,plan,trial,accessPrice,queryPrice,availableApis,limitations,securityImprovements,monitoringAndAnalytics,regions,additionalFeatures,verifiedUptime,verifiedLatency,verifiedBlocksBehindAvg,uptimeSla,bandwidthSla,blocksBehindSla,supportSla,starred,actionButtons
-goldsky-linea-mainnet,Goldsky,linea,NULL,Goldsky,Pay-As-You-Go,TRUE,$0,"$0.40/1M CUs","["GraphQL"]","["900 req/min"]","["DDoS Protection"]","["Usage analytics"]","["EU West","US East"]","["Custom Subgraphs"]",NULL,NULL,NULL,99.9%,NULL,NULL,NULL,FALSE,"[{"label":"Docs","url":"https://docs.goldsky.com/","type":"external"}]"
+slug,provider,chain,address,technology,plan,trial,accessPrice,queryPrice,starred,availableApis,limitations,securityImprovements,monitoringAndAnalytics,regions,additionalFeatures,verifiedUptime,verifiedLatency,verifiedBlocksBehindAvg,actionButtons,uptimeSla,bandwidthSla,blocksBehindSla,supportSla
+chain-love-mainnet-free,!provider:chainlove-free,mainnet,,,,,,,,,,,,,,,,,"[""[Buy](/graph)"", ""[Docs](https://protofire-org.gitbook.io/proteus-shield-docs/blockchains/arbitrum)""]",,,,
 ```
 
 ## Columns

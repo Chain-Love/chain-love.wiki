@@ -14,8 +14,8 @@ Lists block explorers for this chain (Etherscan/Blockscout family or custom).
 ## Example
 
 ```csv
-slug,provider,chain,technology,monitoringAndAnalytics,additionalFeatures,api,sdk,searchCapabilities,smartContractsVerifications,fullHistory,pricing,starred,actionButtons
-etherscan-mainnet,Etherscan,mainnet,Custom,"["Network Metrics","Gas Tracker"]","["Labels","Alerts"]","["REST"]","[]","["Address","Transaction Hash","Block","Token"]",TRUE,TRUE,"Free",FALSE,"[{"label":"Website","url":"https://etherscan.io/","type":"external"}]"
+slug,provider,chain,technology,monitoringAndAnalytics,additionalFeatures,starred,availableApis,sdk,searchCapabilities,smartContractsVerifications,fullHistory,pricing,actionButtons
+arbiscan-one,!provider:arbiscan,one,,,,FALSE,,,,TRUE,TRUE,,"[""[Explorer](https://arbiscan.io/)""]"
 ```
 
 ## Columns

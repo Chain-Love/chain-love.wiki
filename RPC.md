@@ -12,8 +12,8 @@ Lists managed/public RPC endpoints per provider and plan/node type.
 
 ## Example
 ```csv
-slug,provider,plan,nodeType,chain,address,accessPrice,queryPrice,availableApis,limitations,securityImprovements,monitoringAndAnalytics,regions,verifiedUptime,verifiedLatency,verifiedBlocksBehindAvg,uptimeSla,bandwidthSla,blocksBehindSla,supportSla,trial,starred,actionButtons
-quicknode-mainnet-growth-archive,QuickNode,Pay-As-You-Go,Full Archive,mainnet,NULL,$49,"$10-24.8 per 1M requests","["eth","net","web3","debug"]","["12M req/mo","40 rps"]","["DDoS Protection","IP Protection"]","["Usage analytics"]","["US East","EU West"]",NULL,NULL,NULL,99.9%,1G/s,100,"24h response",TRUE,FALSE,"[{"label":"Docs","url":"https://www.quicknode.com/docs","type":"external"}]"
+slug,provider,plan,nodeType,chain,accessPrice,queryPrice,uptimeSla,bandwidthSla,blocksBehindSla,starred,trial,availableApis,limitations,securityImprovements,monitoringAndAnalytics,regions,verifiedUptime,verifiedLatency,verifiedBlocksBehindAvg,actionButtons,address
+somnia-mainnet-free,Somnia,Free,Recent-State,mainnet,0,0,null,null,null,TRUE,FALSE,"[""eth"",""web3"",""net""]","[""Rate limits apply""]","[""DDoS Protection"",""IP Protection""]","[""Usage analytics""]","[""Global""]",null,null,null,"[""[Buy](https://www.ankr.com/)"", ""[Docs](https://docs.ankr.com/)""]",
 ```
 
 ## Columns

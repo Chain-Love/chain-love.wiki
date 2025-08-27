@@ -14,8 +14,8 @@ Lists developer tools used to build/test/debug on this chain (frameworks, SDKs, 
 ## Example
 
 ```csv
-slug,toolName,toolType,tag,price,description,starred,actionButtons
-hardhat,Hardhat,Framework,"["JavaScript","Testing"]",$0,"Smart contract dev toolkit",FALSE,"[{"label":"Docs","url":"https://hardhat.org/docs","type":"external"}]"
+slug,tag,provider,toolType,price,description,starred,actionButtons
+arbitrum-sdk,"[""TypeScript"",""Bridge SDK""]",!provider:arbitrum-sdk,,,,TRUE,"[""[Docs](https://docs.arbitrum.io/sdk/introduction)""]"
 ```
 
 ## Columns

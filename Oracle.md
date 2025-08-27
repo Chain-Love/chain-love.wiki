@@ -13,8 +13,8 @@ Lists oracle providers delivering on‑chain feeds/services for this chain (pric
 ## Example
 
 ```csv
-slug,provider,chain,technology,accessPrice,queryPrice,dataTypes,decentralizationModel,economicalSecurity,economicalSecurityNote,sdk,availableApis,monitoringAndAnalytics,additionalFeatures,auditsPerformed,starred,actionButtons
-chainlink-mainnet,Chainlink,mainnet,Chainlink,Custom,"$10-24.8 per 1M requests","["Asset Prices"]",Decentralized,TRUE,"Slashing + reputation","["Solidity"]","[]","["Usage analytics"]","[]","["OpenZeppelin (Sep 2024)"]",FALSE,"[{"label":"Docs","url":"https://docs.chain.link/","type":"external"}]"
+slug,provider,chain,technology,accessPrice,queryPrice,starred,availableApis,monitoringAndAnalytics,additionalFeatures,dataTypes,decentralizationModel,economicalSecurity,economicalSecurityNote,sdk,auditsPerformed,actionButtons
+chainlink-one,!provider:chainlink,one,,,,TRUE,,,,,,,,,"[""[ARB/USD](https://data.chain.link/feeds/arbitrum/mainnet/arb-usd)"", ""[Docs](https://docs.arbitrum.io/for-devs/oracles/chainlink/)""]"
 ```
 
 ## Columns

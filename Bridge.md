@@ -14,8 +14,8 @@ Lists cross-chain bridges.
 ## Example
 
 ```csv
-slug,provider,chain,technology,supportedChains,assetTypes,price,actionButtons
-hop-mainnet-bridge,Hop,mainnet,Liquidity Network,"[\"arbitrum\",\"optimism\"]","[\"ERC-20\",\"Stablecoins\"]",0.1%,"[{\"label\":\"Bridge Now\",\"url\":\"https://app.hop.exchange/\",\"type\":\"external\"}]"
+slug,provider,chain,technology,openSource,support,starred,availableApis,monitoringAndAnalytics,additionalFeatures,assetTypes,txSpeedSla,throughputSla,price,economicalSecurity,economicalSecurityNote,auditsPerformed,decentralizationModel,sdk,actionButtons,supportedChains
+arbitrum-one,!provider:arbitrum-native,one,,,,TRUE,,,,,,,,,,,,,"[""[Bridge](https://bridge.arbitrum.io/)""]",
 ```
 
 ## Columns

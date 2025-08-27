@@ -15,7 +15,7 @@ Lists analytics providers that publish dashboards or APIs for chain metrics (e.g
 
 ```csv
 slug,provider,chain,dataSources,hasDashboard,availableApis,price,starred,actionButtons
-dune-mainnet,Dune Analytics,mainnet,"[\"Transactions\",\"Gas Usage\"]",TRUE,[],$0,FALSE,"[{\"label\":\"Dashboard\",\"url\":\"https://dune.com/ethereum\",\"type\":\"external\"}]"
+dune-one,!provider:dune,one,,,,,FALSE,"[""[Dashboard](https://dune.com/datawarlock/arbitrum-economics)""]"
 ```
 
 ## Columns
