@@ -18,15 +18,14 @@ Links to useful resources (website, docs, dashboards).
 
 **Blank**: Yes
 
-**Format**: JSON list of {label, url, type}
+**Format**: JSON list
 
-**Examples**: `[{"label": "Docs", "url": "https://docs.quicknode.com/", "type": "external"}]`
+**Examples**: `["[Docs](https://docs.quicknode.com/)"]`
 
 **Tips**:
 * Max 2 buttons.
 * Use short labels: Docs, Website, GitHub, Buy.
 * Link directly to the most relevant page (e.g., provider page for that network).
-* Type = `external` (only Chain.Love uses `internal`).
 * **Public** endpoints - `Send Requests` button with direct link.
 * **Enterprise** provers - `Contact Sales` button with contact form link.
 
