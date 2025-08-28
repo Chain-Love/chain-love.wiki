@@ -4,7 +4,7 @@ Lists analytics providers that publish dashboards or APIs for chain metrics (e.g
 
 ## Storage path
 
-`networks/<network_name>/analytics.csv`
+`networks/<network_name>/analytic.csv`
 
 ## When to add
 
