@@ -96,7 +96,7 @@ Plan/tier.
 **Examples**: `Free`, `Pay-As-You-Go`, `Enterprise`, `Dedicated`
 
 **Tips**:
-* Pick from example plans; if none match, choose closest or submit issue/PR.
+* Pick from example plans; if none match, choose closest or submit [DBIP (Database Improvement Proposal) issue](https://github.com/Chain-Love/chain-love/issues) to propose adding new option.
 
 ## `trial`
 
