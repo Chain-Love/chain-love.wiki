@@ -85,7 +85,7 @@ Pricing model.
 * Write "Subscription-based" if pricing is by subscription.
 * Keep it short.
 
-### `plan`
+## `plan`
 
 Plan/tier.
 
@@ -98,7 +98,7 @@ Plan/tier.
 **Tips**:
 * Pick from example plans; if none match, choose closest or submit issue/PR.
 
-### `trial`
+## `trial`
 
 Trial available.  
 
