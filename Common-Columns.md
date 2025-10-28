@@ -11,6 +11,7 @@ Unique identifier for the entry.
 **Tips**:
 * Must be unique within a file.
 * Include provider + chain for clarity.
+* Can't contain spaces
 
 ## `actionButtons`
 
