@@ -38,11 +38,13 @@ Node type by data availability.
 
 **Format**: text
 
-**Examples**: `Recent-State`, `Full Archive`
+**Examples**: `Recent-State`, `Full Archive`, `Custom`
 
 **Tips**:
 
-* Use only `Recent-State`/`Full Archive` unless approved.
+* In the majority of the cases should be either `Recent-State` or `Full Archive`
+* `Custom` is used only if provider provides only an API that is not standard for the RPC nodes of the network. For example - only an API to fetch balance without support for any other methods. Duplicate this information in the `availableApis` column.
+* Use other, more specific options only if it is necessary for developers to distinguish between more specific node types.
 
 ### `chain`
 
