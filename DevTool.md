@@ -14,7 +14,7 @@ Lists developer tools used to build/test/debug on this chain (frameworks, SDKs, 
 ## Example
 
 ```csv
-slug,tag,provider,toolType,price,description,starred,actionButtons
+slug,tag,provider,plan,toolType,price,description,starred,actionButtons
 thirdweb,"[""Smart Contract Development"", ""No-code tools"", ""Account abstraction"", ""Payments"", ""RPC""]",Thirdweb,Tool,0,"Complete Web3 development framework for building, launching, managing dApps",FALSE,"[""[Docs](https://thirdweb.com)""]"
 ```
 
@@ -29,6 +29,10 @@ Refer to [Common Columns](Common-Columns#slug).
 Refer to [Common Columns](Common-Columns#provider).
 
 **Examples**: `Hardhat`, `Foundry`.
+
+### `plan`
+
+Refer to [Common Columns](Common-Columns#plan).
 
 ### `toolType`
 
