@@ -26,6 +26,7 @@ Links to useful resources (website, docs, dashboards).
 **Tips**:
 * Max 2 buttons.
 * Use short labels: Docs, Website, GitHub, Buy.
+* Do not repeat labels for the same entity
 * Link directly to the most relevant page (e.g., provider page for that network).
 * **Public** endpoints - `Send Requests` button with direct link.
 * **Enterprise** provers - `Contact Sales` button with contact form link.
