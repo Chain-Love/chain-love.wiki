@@ -84,7 +84,6 @@ Pricing model.
 
 **Tips**:
 * Write $0 for free access.
-* Write "Subscription-based" if pricing is by subscription.
 * Keep it short.
 
 ## `planType`
