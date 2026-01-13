@@ -87,18 +87,36 @@ Pricing model.
 * Write "Subscription-based" if pricing is by subscription.
 * Keep it short.
 
-## `plan`
+## `planType`
 
-Plan/tier.
+Plan/tier category according to Chain.Love's classification.
 
 **Blank**: No
 
 **Format**: text
 
-**Examples**: `Free`, `Pay-As-You-Go`, `Enterprise`, `Dedicated`
+**Examples**: 
+- `Free` - no payments needed;
+- `One-time payment` - pay once, use forever, "lifetime license";
+- `Dedicated` - pay monthly, not depending on usage;
+- `Pay-As-You-Go` - your payment depends on your usage and does not require you to change plan when usage spikes;
+- `Tiered` - your payment depends on your usage, so you have to choose plan that suits your needs in advance;
+- `Enterprise` - custom pricing, usually requires "Contact us" or "Talk to sales" to use this plan.
 
 **Tips**:
 * Pick from example plans; if none match, choose closest or submit [DBIP (Database Improvement Proposal) issue](https://github.com/Chain-Love/chain-love/issues) to propose adding new option.
+
+## `planName`
+
+Plan/tier name according to provider's specification
+
+**Blank**: No
+
+**Format**: text
+
+**Examples**: `Developer`, `Team`, `Growth`, etc.
+
+
 
 ## `trial`
 
