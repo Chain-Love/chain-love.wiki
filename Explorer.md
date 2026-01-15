@@ -14,8 +14,9 @@ Lists block explorers for this chain (Etherscan/Blockscout family or custom).
 ## Example
 
 ```csv
-slug,provider,chain,technology,monitoringAndAnalytics,additionalFeatures,starred,availableApis,sdk,searchCapabilities,smartContractsVerifications,fullHistory,pricing,actionButtons
-polygonscan-mainnet,Polygonscan,mainnet,Web,"[""Transactions"",""Token transfers"",""Blocks"",""Addresses""]","[""Verified Contracts"",""API access""]",TRUE,"[""REST API""]",[],"[""Search"",""Filter"",""Labels""]",TRUE,TRUE,FREE,"[""[Explorer](https://polygonscan.com/)""]"
+slug,provider,actionButtons,chain,technology,monitoringAndAnalytics,additionalFeatures,starred,availableApis,sdk,searchCapabilities,smartContractsVerifications,fullHistory,pricing
+blockscout-mainnet,!provider:blockscout,"[""[Explorer](https://polygon.blockscout.com/)""]",mainnet,,,,,,,,,,
+polygonscan-amoy,Polygonscan,"[""[Explorer](https://amoy.polygonscan.com/)""]",amoy,Etherscan,"[""Transactions"",""Token transfers"",""Blocks"",""Addresses""]","[""Verified Contracts"",""API access""]",TRUE,"[""REST API""]",,"[""Search"",""Filter""]",TRUE,TRUE,Free
 ```
 
 ## Columns
@@ -27,6 +28,10 @@ Refer to [Common Columns](Common-Columns#slug).
 ### `provider`
 
 Refer to [Common Columns](Common-Columns#provider).
+
+### `actionButtons`
+
+See [Common Columns](Common-Columns#actionButtons).
 
 ### `chain`
 
@@ -65,7 +70,11 @@ Notable extra features.
 
 **Examples**: `["Token Tracker","Labels","Alerts","NFT Explorer"]`
 
-### `api`
+### `starred`
+
+Refer to [Common Columns](Common-Columns#starred).
+
+### `availableApis`
 
 Public API types.
 
@@ -117,18 +126,10 @@ History from genesis is available and browsable.
 
 ### `pricing`
 
-Access tier for advanced APIs.
+Access tier for advanced features/APIs.
 
 **Blank**: Yes
 
 **Format**: text
 
 **Examples**: `Free`, `$100/mo`
-
-### `starred`
-
-Refer to [Common Columns](Common-Columns#starred).
-
-### `actionButtons`
-
-See [Common Columns](Common-Columns#actionButtons).

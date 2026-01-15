@@ -14,8 +14,9 @@ Lists cross-chain bridges.
 ## Example
 
 ```csv
-slug,provider,chain,technology,openSource,support,starred,availableApis,monitoringAndAnalytics,additionalFeatures,assetTypes,txSpeedSla,throughputSla,price,economicalSecurity,economicalSecurityNote,auditsPerformed,decentralizationModel,sdk,actionButtons,supportedChains
-hyperlane-mainnet,Hyperlane,mainnet,Permissionless Cross-Chain Messaging & Token Bridging,TRUE,"[""Discord"",""Twitter"",""Email""]",TRUE,"[""Cross-chain Messaging"",""Token Bridging Warp Routes""]","[""Mailbox System"",""Custom Dashboards""]","[""Modular Security (ISM)"", ""Permissionless Deployment"", ""Multi-VM Support"", ""Interchain Accounts""]","[""ERC-20"", ""ERC-721"", ""Native Tokens"", ""SVM-based Assets""]",,,Gas Fee,TRUE,"""$5B economic security via AVS, Modular Interchain Security Modules (ISM)""","[""Yes""]",Decentralized,"[""TypeScript SDK"",""CLI""]","[""[Bridge](https://hyperlane.xyz)"", ""[Docs](https://docs.hyperlane.xyz/)""]",[]
+slug,provider,actionButtons,chain,technology,txSpeedSla,throughputSla,openSource,starred,availableApis,monitoringAndAnalytics,additionalFeatures,assetTypes,price,economicalSecurity,economicalSecurityNote,auditsPerformed,decentralizationModel,sdk,support,supportedChains
+axelar-mainnet,!provider:axelar,"[""[Bridge](https://app.squidrouter.com/?chains=314)"",""[Filecoin Cross-Chain Docs](https://docs.filecoin.io/smart-contracts/advanced/cross-chain-bridges)""]",mainnet,,,,,FALSE,,,,,,,,,,,,
+chainsafe-filecoin-bridge,ChainSafe Systems,"[""[GitHub](https://github.com/ChainSafe/filecoindot)""]",testnet,Substrate-Based Bridge,null,null,TRUE,FALSE,"[""REST"",""SDK""]","[""Partial – dev dashboards""]","[""Filecoin ↔ Substrate chains (experimental)""]","[""FIL"",""wFIL""]",[Gas fee](https://blog.chainsafe.io/transaction-fee-mechanism-design/),TRUE,Open-source bridge/relayer framework built by ChainSafe; auditing for full Filecoin bridge not publicly final.,,Semi-decentralized,"[""Rust"",""JavaScript""]","[""Discord"",""Telegram""]","[""Polkadot Substrate-based chains, potentially Filecoin""]"
 ```
 
 ## Columns
@@ -27,6 +28,10 @@ Refer to [Common Columns](Common-Columns#slug).
 ### `provider`
 
 Refer to [Common Columns](Common-Columns#provider).
+
+### `actionButtons`
+
+See [Common Columns](Common-Columns#actionButtons).
 
 ### `chain`
 
@@ -47,6 +52,32 @@ Bridge mechanism/family.
 * Avoid marketing language.
 * Can match provider name.
 * Use `custom` if no standard tech exists.
+
+### `txSpeedSla`
+
+Target transfer time.
+
+**Blank**: Yes
+
+**Format**: text
+
+**Examples**: `Instant`, `<10 min`, `~15–60 min`
+
+**Tips**:
+* Use clear qualifiers (`Instant`/`<N min`).
+
+### `throughputSla`
+
+Throughput/capacity.
+
+**Blank**: Yes
+
+**Format**: text
+
+**Examples**: `100 tx/s`, `10k transfers/day`
+
+**Tips**:
+* Include unit + period.
 
 ### `openSource`
 
@@ -139,32 +170,6 @@ Supported asset categories.
 **Tips**:
 * Use canonical names.
 
-### `txSpeedSla`
-
-Target transfer time.
-
-**Blank**: Yes
-
-**Format**: text
-
-**Examples**: `Instant`, `<10 min`, `~15–60 min`
-
-**Tips**:
-* Use clear qualifiers (`Instant`/`<N min`).
-
-### `throughputSla`
-
-Throughput/capacity.
-
-**Blank**: Yes
-
-**Format**: text
-
-**Examples**: `100 tx/s`, `10k transfers/day`
-
-**Tips**:
-* Include unit + period.
-
 ### `price`
 
 See [Common Columns](Common-Columns#price).
@@ -232,7 +237,3 @@ Official SDK languages.
 ### `starred`
 
 See [Common Columns](Common-Columns#starred).
-
-### `actionButtons`
-
-See [Common Columns](Common-Columns#actionButtons).

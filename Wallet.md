@@ -14,8 +14,10 @@ Lists end‑user wallets (extension, mobile, desktop, hardware) that support thi
 ## Example
 
 ```csv
-slug,provider,openSource,supportedPlatforms,custodial,mfa,msig,hardware,keyExport,native,evm,tendermint,tokensSupport,staking,price,support,audit,languages,starred,actionButtons
-metamask,Metamask,TRUE,"[""Chrome"",""Firefox"",""Edge"",""iOS"",""Android""]",FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,TRUE,FALSE,"[""ERC-20"",""ERC-721"",""ERC-1155""]",FALSE,0,"[""email"",""helpdesk""]","[""October 2024 by ConsenSys Diligence""]","[""EN"",""ES"",""FR"",""RU"",""ZH"",""JA""]",TRUE,"[""[Website](https://metamask.io/)""]"
+slug,provider,actionButtons,openSource,supportedPlatforms,custodial,mfa,msig,hardware,keyExport,native,evm,tendermint,tokensSupport,staking,price,support,audit,languages,starred
+atomic-wallet,!provider:atomic-wallet,,,,,,,,,,,,,,,,,,
+defly,Defly,"[""[Website](https://defly.app/)""]",TRUE,"[""iOS"",""Android""]",FALSE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,"[""ALGO"",""Algorand Standard Assets (ASA)""]",TRUE,$0,"[""twitter"",""telegram"",""website"",""discord"",""[email](support@defly.app)""]","[""Kudelski security (June 2022)""]","[""EN""]",FALSE
+
 ```
 
 ## Columns
@@ -28,6 +30,9 @@ Refer to [Common Columns](Common-Columns#slug).
 
 Refer to [Common Columns](Common-Columns#provider). Examples: `Metamask`, `Rabby`.
 
+### `actionButtons`
+
+Refer to [Common Columns](Common-Columns#actionButtons).
 
 ### `openSource`
 
@@ -167,7 +172,4 @@ UI languages.
 **Examples**: `["EN","ES"]`
 
 ### `starred`
-Refer to [Common Columns](Common-Columns#starred).
-
-### `actionButtons`
-Refer to [Common Columns](Common-Columns#actionButtons).
+Refer to [Common Columns](Common-Columns#starred)

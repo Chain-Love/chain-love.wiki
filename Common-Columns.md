@@ -115,8 +115,6 @@ Plan/tier name according to provider's specification
 
 **Examples**: `Developer`, `Team`, `Growth`, etc.
 
-
-
 ## `trial`
 
 Trial available.  

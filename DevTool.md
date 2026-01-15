@@ -14,8 +14,9 @@ Lists developer tools used to build/test/debug on this chain (frameworks, SDKs, 
 ## Example
 
 ```csv
-slug,tag,provider,plan,toolType,price,description,starred,actionButtons
-thirdweb,"[""Smart Contract Development"", ""No-code tools"", ""Account abstraction"", ""Payments"", ""RPC""]",Thirdweb,Tool,0,"Complete Web3 development framework for building, launching, managing dApps",FALSE,"[""[Docs](https://thirdweb.com)""]"
+slug,provider,actionButtons,toolType,tag,price,planName,planType,description,starred
+algokit-cli,AlgoKit,"[""[Docs](https://dev.algorand.co/algokit/algokit-intro/)""]",CLI,"[""Bootstrap"",""Compile"",""Completions"",""Deploy"",""Dispenser"",""Doctor"",""Explore"",""Generate"",""Goal"",""Init"",""LocalNet"",""Project"",""Task""]",
+blockdaemon-sdk-enterprise,!provider:blockdaemon-sdk-enterprise,,,,,,,,
 ```
 
 ## Columns
@@ -30,9 +31,9 @@ Refer to [Common Columns](Common-Columns#provider).
 
 **Examples**: `Hardhat`, `Foundry`.
 
-### `plan`
+### `actionButtons`
 
-Refer to [Common Columns](Common-Columns#plan).
+Refer to [Common Columns](Common-Columns#actionButtons).
 
 ### `toolType`
 
@@ -62,6 +63,14 @@ Search tags.
 
 Refer to [Common Columns](Common-Columns#price).
 
+### `planName`
+
+Refer to [Common Columns](Common-Columns#planName).
+
+### `planType`
+
+Refer to [Common Columns](Common-Columns#planType).
+
 ### `description`
 
 What the tool does.
@@ -78,7 +87,3 @@ What the tool does.
 ### `starred`
 
 Refer to [Common Columns](Common-Columns#starred).
-
-### `actionButtons`
-
-Refer to [Common Columns](Common-Columns#actionButtons).

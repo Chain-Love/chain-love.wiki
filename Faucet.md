@@ -14,8 +14,9 @@ Lists official/community **testnet** faucets for this chain.
 ## Example
 
 ```csv
-slug,provider,chain,requiresLogin,hasCaptcha,requiredMainnetBalance,price,dripLimitAmount,dripLimitPeriod,additionalNotes,starred,actionButtons
-polygon-official-amoy-faucet,Polygon,amoy,FALSE,TRUE,null,0,0.2 AMOY,24h,"[""Official Polygon faucet (Amoy)""]",FALSE,"[""[Get POL](https://faucet.polygon.technology/)""]"
+slug,provider,actionButtons,chain,requiresLogin,hasCaptcha,requiredMainnetBalance,price,dripLimitAmount,dripLimitPeriod,additionalNotes,starred
+alchemy-sepolia-faucet,!provider:alchemy-faucet,"[""[Faucet](https://www.alchemy.com/faucets/optimism-sepolia)""]",testnet,,,,,0.1 ETH,72h,,
+chain-platform-sepolia-faucet,Chain Platform,"[""[Faucet](https://faucet.chainplatform.co/faucets/ethereum-sepolia/)""]",testnet,FALSE,TRUE,,$0,0.1 ETH,24h,,FALSE
 ```
 
 ### `slug`
@@ -23,6 +24,9 @@ Refer to [Common Columns](Common-Columns#slug).
 
 ### `provider`
 Refer to [Common Columns](Common-Columns#provider).
+
+### `actionButtons`
+Refer to [Common Columns](Common-Columns#actionButtons).
 
 ### `chain`
 Refer to [Common Columns](Common-Columns#chain).
@@ -88,6 +92,3 @@ Extra requirements/instructions.
 
 ### `starred`
 Refer to [Common Columns](Common-Columns#starred).
-
-### `actionButtons`
-Refer to [Common Columns](Common-Columns#actionButtons).

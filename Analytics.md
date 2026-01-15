@@ -14,8 +14,9 @@ Lists analytics providers that publish dashboards or APIs for chain metrics (e.g
 ## Example
 
 ```csv
-slug,provider,chain,dataSources,hasDashboard,availableApis,price,starred,actionButtons
-nansen-polygon,Nansen,polygon,"[""Macro Analytics"", ""Wallet Tracking"", ""Portfolio"", ""On-Chain Activity"", ""Bridge Activity""]",TRUE,[],Subscription-based,FALSE,"[""[Dashboard](https://app.nansen.ai/macro/blockchains?chain=polygon)""]"
+slug,provider,actionButtons,chain,dataSources,hasDashboard,availableApis,price,planName,planType,starred
+algorand-metrics-dashboard-mainnet,Algorand,"[""[Dashboard](https://algorand.co/metrics)""]",mainnet,"[""Transactions"",""Network Metrics"",""Active Addresses"",""Block Data"",""Performance Metrics""]",TRUE,"[""Real-time Metrics API"",""Network Status API""]",$0,,Free,FALSE
+cryptoquant-mainnet,!provider:cryptoquant,"[""[Dashboard](https://cryptoquant.com/asset/algo/summary)""]",mainnet,,,,,,,
 ```
 
 ## Columns
@@ -27,6 +28,10 @@ Refer to [Common Columns](Common-Columns#slug).
 ### `provider`
 
 Refer to [Common Columns](Common-Columns#provider).
+
+### `actionButtons`
+
+See [Common Columns](Common-Columns#actionButtons).
 
 ### `chain`
 
@@ -67,10 +72,14 @@ APIs available.
 
 See [Common Columns](Common-Columns#price).
 
+### `planName`
+
+Refer to [Common Columns](Common-Columns#planName).
+
+### `planType`
+
+Refer to [Common Columns](Common-Columns#planType).
+
 ### `starred`
 
 See [Common Columns](Common-Columns#starred).
-
-### `actionButtons`
-
-See [Common Columns](Common-Columns#actionButtons).
