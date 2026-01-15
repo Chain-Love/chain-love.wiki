@@ -19,13 +19,13 @@ Each service type has its own table with predefined columns. Contributors should
 * [Provider References](Provider-References)
 * [Common Columns](Common-Columns)
 
+
 ### Tables
 * [Analytics](Analytics)
 * [Bridge](Bridge)
 * [DevTool](DevTool)
 * [Explorer](Explorer)
 * [Faucet](Faucet)
-* [Indexing](Indexing)
 * [Oracle](Oracle)
-* [RPC](RPC)
+* [API](API) (According to [#333](https://github.com/Chain-Love/chain-love/pull/333) RPC & Indexing categories merged into API.)
 * [Wallet](Wallet)
