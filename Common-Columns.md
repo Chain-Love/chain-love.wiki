@@ -71,6 +71,7 @@ Service target chain/scope.
 **Tips**:
 * Use common names like `mainnet`, `testnet`, `sepolia`.
 * Default to `mainnet`/`testnet` unless a chain name (e.g., `sepolia`) is more specific or widely used.
+* Do not put this in `""` (quotes) unless strictly necessary.
 
 ## `price`
 
