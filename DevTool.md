@@ -43,11 +43,12 @@ Primary category.
 
 **Format**: text
 
-**Examples**: `Framework`, `SDK`, `Library`, `Testing`, `Security`, `CLI`
+**Examples**: `Framework`, `SDK`, `Library`, `Testing`, `Security`, `CLI`, `Tool`, `Finance`
 
 **Tips**:
 * One primary type per tool.
 * Put secondary roles into `tag`.
+* Use `Tool` as a value only if you can't specify any more specific tool type.
 
 ### `tag`
 
