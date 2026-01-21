@@ -43,7 +43,7 @@ Primary category.
 
 **Format**: text
 
-**Examples**: `Framework`, `SDK`, `Library`, `Testing`, `Security`, `CLI`, `Tool`, `Finance`
+**Examples**: `Framework`, `Development platform`, `Bundler`, `Testing and debugging`, `SDK`, `Library`, `Testing`, `Security and compliance`, `CLI`, `Tool`, `Finance`, `NFT`, `AI`
 
 **Tips**:
 * One primary type per tool.
