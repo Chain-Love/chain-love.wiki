@@ -55,24 +55,6 @@ Primary category.
 
 ##### Tool type definitions
 
-
-у п
-1 1
-1 1
-1 1
-1 1
-(1) 1
-    1
-    1
-    1
-    1
-
-
-
-946999999999999999999
-1004534841376417193152566
-А не русизм ли это часом?
-
 ###### AI
 Tools that mainy use machine learning or artificial intelligence to improve developers' life.
 
