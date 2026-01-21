@@ -45,10 +45,26 @@ Primary category.
 
 **Examples**: `Framework`, `Development platform`, `Bundler`, `Testing and debugging`, `SDK`, `Library`, `Security and compliance`, `CLI`, `Tool`, `Finance`, `NFT`, `AI`
 
-**Tips**:
+#### How to choose the tool type
+
+**General rules**:
 * One primary type per tool.
 * Put secondary roles into `tag`.
 * Use `Tool` as a value only if you can't specify any more specific tool type.
+
+##### Tool type definitions
+
+###### Framework
+
+Defines application structure and control flow.
+
+**Examples**: TBD
+
+##### Common edge cases
+
+- **SDK vs Library**
+
+TBD
 
 ### `tag`
 
