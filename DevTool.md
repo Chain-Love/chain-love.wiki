@@ -54,6 +54,13 @@ Primary category.
 
 ##### Tool type definitions
 
+###### Finance
+
+Helps with accounting and finance. 
+Yes, it is pretty much clear, that Web3 is a finance-oriented technology in general, but the right question to assign dev tool to this category would be: "Do we use it to help accountants do their job better?"
+
+Examples: RequestNetwork
+
 ###### Framework
 
 Defines application structure and control flow.
