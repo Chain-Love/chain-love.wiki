@@ -44,7 +44,7 @@ Primary category.
 
 **Format**: text
 
-**Examples**: `Framework`, `Development platform`, `Bundler`, `Testing and debugging`, `SDK`, `Library`, `Security and compliance`, `CLI`, `Tool`, `Finance`, `NFT`, `AI`
+**Examples**: `Framework`, `Development platform`, `Testing and debugging`, `SDK`, `Library`, `Security and compliance`, `CLI`, `Tool`, `Finance`, `NFT`, `AI`
 
 #### How to choose the tool type
 
@@ -70,42 +70,42 @@ Tools for storing, querying, indexing, migrating, or managing structured or unst
 
 **Examples**: OrbitDB, TimescaleDB
 
-Development platform
+###### Development platform
 End-to-end platforms that provide infrastructure, services, and tooling to build, deploy, and operate applications (e.g. hosting, CI/CD, APIs, dashboards).
 
 **Examples**: Thirdweb
 
-NFT
+###### NFT
 Tools specifically designed for creating, managing, minting, indexing, or interacting with non-fungible tokens and related ecosystems.
 
 **Examples**: Ocean, Rarible, Reservoir, Crossmint, POAP
 
-Framework
+###### Framework
 Opinionated foundations that define structure and patterns for building applications, libraries, or services (e.g. web frameworks, smart contract frameworks).
 
 **Examples**: Truffle, Foundry
 
-IDE
+###### IDE
 Integrated development environments that provide a complete workspace for writing, debugging, and managing code (e.g. editor, debugger, extensions).
 
 **Examples**: Remix
 
-Library
+###### Library
 Reusable code packages that solve a specific problem or add functionality, intended to be embedded into applications rather than used standalone.
 
 **Examples**: ensjs
 
-SDK
+###### SDK
 Curated sets of libraries, tools, and documentation that simplify building against a specific API, protocol, or platform.
 
 **Examples**: alchemy-sdk, ceramic-sdk, chainbase-sdk
 
-Testing and Debugging
+###### Testing and Debugging
 Tools used to validate correctness, performance, and reliability of software, or to diagnose and fix issues (e.g. tests, profilers, debuggers, simulators).
 
 **Examples**: jeb-decompiler
 
-Tokenomics and staking
+###### Tokenomics and staking
 Tools for issuing tokens, managing staking, rewards, slashing, and economic models.
 
 **Examples**: decubate tms
