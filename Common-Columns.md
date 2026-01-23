@@ -72,6 +72,7 @@ Service target chain/scope.
 * Use common names like `mainnet`, `testnet`, `sepolia`.
 * Default to `mainnet`/`testnet` unless a chain name (e.g., `sepolia`) is more specific or widely used.
 * Do not put this in `""` (quotes) unless strictly necessary.
+* Always lowercase for `testnet` and `mainnet`, and preferrably lowercase for all the other entries, unless the chain name have to be written in upper or mixed case.
 
 ## `price`
 
