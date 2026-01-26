@@ -1,6 +1,6 @@
 ## Purpose
 
-Serves as a "purgatory" for services that are important to know about when working in Web3, but that doesn't have it's own unique category.
+Services (previously known as DevTools) serve as a "purgatory" for services that are important to know about when working in Web3, but that doesn't have it's own unique category.
 **Please note, that only web3-specific services are accepted for this category.**
 
 ## Storage path
