@@ -23,7 +23,7 @@ Each service type has its own table with predefined columns. Contributors should
 ### Tables
 * [Analytics](Analytics)
 * [Bridge](Bridge)
-* [Services (previously known as DevTool)](Services (previously known as DevTools))
+* [Services (previously known as DevTool)](Services)
 * [SDK](SDK)
 * [Explorer](Explorer)
 * [Faucet](Faucet)
