@@ -1,11 +1,11 @@
 ## Purpose
 
-Lists developer tools used to build/test/debug on this chain (frameworks, SDKs, CLIs, security/testing).
-**Please note, that only web3-specific developer tools are accepted for this category.** Meaning, regular IDEs like `VS Studio` will not be considered for Chain.Love's DB.
+Serves as a "purgatory" for services that are important to know about when working in Web3, but that doesn't have it's own unique category.
+**Please note, that only web3-specific services are accepted for this category.**
 
 ## Storage path
 
-`networks/<network_name>/devTool.csv`
+`networks/<network_name>/services.csv`
 
 ## When to add
 
@@ -44,7 +44,7 @@ Primary category.
 
 **Format**: text
 
-**Examples**: `Framework`, `Development platform`, `Testing and debugging`, `SDK`, `Library`, `Security and compliance`, `CLI`, `Tool`, `Finance`, `NFT`, `AI`
+**Examples**: `Development platform`, `Testing and debugging`, `Security and compliance`, `CLI`, `Tool`, `Finance`, `NFT`, `AI`
 
 #### How to choose the tool type
 
@@ -80,25 +80,10 @@ Tools specifically designed for creating, managing, minting, indexing, or intera
 
 **Examples**: Ocean, Rarible, Reservoir, Crossmint, POAP
 
-###### Framework
-Opinionated foundations that define structure and patterns for building applications, libraries, or services (e.g. web frameworks, smart contract frameworks).
-
-**Examples**: Truffle, Foundry
-
 ###### IDE
 Integrated development environments that provide a complete workspace for writing, debugging, and managing code (e.g. editor, debugger, extensions).
 
 **Examples**: Remix
-
-###### Library
-Reusable code packages that solve a specific problem or add functionality, intended to be embedded into applications rather than used standalone.
-
-**Examples**: ensjs
-
-###### SDK
-Curated sets of libraries, tools, and documentation that simplify building against a specific API, protocol, or platform.
-
-**Examples**: alchemy-sdk, ceramic-sdk, chainbase-sdk
 
 ###### Testing and Debugging
 Tools used to validate correctness, performance, and reliability of software, or to diagnose and fix issues (e.g. tests, profilers, debuggers, simulators).
@@ -116,12 +101,6 @@ Helps with accounting and finance.
 Yes, it is pretty much clear, that Web3 is a finance-oriented technology in general, but the right question to assign dev tool to this category would be: "Do we use it to help accountants do their job better?"
 
 **Examples**: RequestNetwork
-
-##### Common edge cases
-
-- **SDK vs Library**
-
-Usually, SDK is a set of libraries. However, sometimes we see SDKs being called libraries and vice-versa, so general rule is to use the naming the owners use if it exists, otherwise - if there are more than one library it is better to consider it SDK.
 
 ### `tag`
 
@@ -153,7 +132,7 @@ What the tool does.
 
 **Format**: text
 
-**Examples**: `Framework for building/testing/deploying contracts`
+**Examples**: `Used for testing smart contracts`
 
 **Tips**:
 * Keep it short, prefer one sentence.
