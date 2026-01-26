@@ -16,3 +16,7 @@ These rules apply across all categories and columns. Avoid repeating them inside
 ## JSON columns
 
 * Always validate JSON with [jsonformatter.org](https://jsonformatter.org/).
+
+## Common abbreviations
+
+* **"TBD"** can be used only by the internal Chain.Love's team and is added when major changes happens in DB (for example - adding a number of new columns with values that are not yet defined in the DB). It exists to ensure external contributors does not remain blocked by the changes provided by the Chain.Love's team.
