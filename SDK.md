@@ -39,13 +39,13 @@ Refer to [Common Columns](Common-Columns#actionButtons).
 
 ### `toolType`
 
-Primary category. Should be one of the 3 types listed below, but may be something else entirely if necessary.
+Primary category. Should be one of the 4 types listed below, but may be something else entirely if necessary.
 
 **Blank**: No
 
 **Format**: text
 
-**Examples**: `Framework`, `SDK`, `Library`
+**Examples**: `Framework`, `SDK`, `Library`, `Programming Language`
 
 #### How to choose the tool type
 
@@ -71,6 +71,7 @@ What programming language this entity is for?
 
 **Tips**:
 * If there is a library/sdk/framework that can be used across several programming languages we suggest creating separate entity for each of them.
+* It looks a bit strange, but yes, if `toolType` is "Programming Language", then `programmingLanguage` will likely be the same as provider name.
 
 ### `tag`
 
