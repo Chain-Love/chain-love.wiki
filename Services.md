@@ -60,6 +60,11 @@ Tools that mainy use machine learning or artificial intelligence to improve deve
 
 **Examples**:
 
+###### CLI
+Text-based interface that allows developers to interact with software and operating systems by typing commands into a terminal or console
+
+**Examples**: eth-cli
+
 ###### Security and compliance
 Tools focused on protecting systems, data, and users, or ensuring compliance with standards and regulations (e.g. audits, access control, privacy and certifications).
 
