@@ -109,9 +109,9 @@ Plan/tier category according to Chain.Love's classification.
 
 ## `planName`
 
-Plan/tier name according to provider's specification
+Plan/tier name according to provider's specification. Should be empty if the same as `planType`
 
-**Blank**: No
+**Blank**: Yes
 
 **Format**: text
 
@@ -121,7 +121,7 @@ Plan/tier name according to provider's specification
 
 Trial available.  
 
-**Blank:** False
+**Blank:** No
 
 **Format:** TRUE/FALSE
 
