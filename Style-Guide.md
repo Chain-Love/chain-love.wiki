@@ -8,6 +8,7 @@ These rules apply across all categories and columns. Avoid repeating them inside
 * For adding new columns and providers category please create an issue in the repository.
 * For most columns the Markdown is supported - can be useful when it is necessary to provide specific links in the text.
 * Avoid duplicating information in the columns as much as possible.
+* A-z sorting in every document is mandatory
 
 ## Booleans
 
