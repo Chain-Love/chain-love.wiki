@@ -16,7 +16,7 @@ Each service type has its own table with predefined columns. Contributors should
 
 ### General Guides
 * [Style Guide](Style-Guide)
-* [Provider References](Provider-References)
+* [Provider References](Provider-References-&-Offchain)
 * [Common Columns](Common-Columns)
 
 
