@@ -22,11 +22,11 @@ Each service type has its own table with predefined columns. Contributors should
 
 ### Tables
 * [Analytics](Analytics)
-* [Bridge](Bridge)
+* [Bridges](Bridges)
 * [Services (previously known as DevTool)](Services)
-* [SDK](SDK)
-* [Explorer](Explorer)
-* [Faucet](Faucet)
-* [Oracle](Oracle)
-* [API](API) (According to [#333](https://github.com/Chain-Love/chain-love/pull/333) RPC & Indexing categories merged into API.)
-* [Wallet](Wallet)
+* [SDKs](SDKs)
+* [Explorers](Explorers)
+* [Faucets](Faucets)
+* [Oracles](Oracles)
+* [APIs](APIs) (According to [#333](https://github.com/Chain-Love/chain-love/pull/333) RPC & Indexing categories merged into API.)
+* [Wallets](Wallets)
