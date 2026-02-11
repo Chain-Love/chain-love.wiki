@@ -12,11 +12,14 @@ Each service type has its own table with predefined columns. Contributors should
 4. Fill rows according to the rules.
 5. Submit a PR.
 
+## How to Consume
+Visit https://chain.love for human access and `json` branch of the repo for the API-based access.
+
 ## Navigation
 
 ### General Guides
 * [Style Guide](Style-Guide)
-* [Provider References](Provider-References-&-Offchain)
+* [Provider References & Offchain folder](Provider-References-&-Offchain)
 * [Common Columns](Common-Columns)
 
 
@@ -24,9 +27,13 @@ Each service type has its own table with predefined columns. Contributors should
 * [Analytics](Analytics)
 * [Bridges](Bridges)
 * [Services (previously known as DevTool)](Services)
-* [SDKs](SDKs)
+* [Databases & Storages](Storages)
+* [Frameworks, libraries, SDKs](SDKs)
 * [Explorers](Explorers)
 * [Faucets](Faucets)
 * [Oracles](Oracles)
-* [APIs](APIs) (According to [#333](https://github.com/Chain-Love/chain-love/pull/333) RPC & Indexing categories merged into API.)
+* [RPC, Explorers and custom Web3 APIs](APIs) (According to [#333](https://github.com/Chain-Love/chain-love/pull/333) RPC & Indexing categories merged into API.)
+* [Everything related to security](Security) in web3
+* [On&Off-ramp solutions](Ramps)
+* [Platforms](Platforms) - suite of software tools, services, and infrastructure in one place, designed to enable developers to build, test, and deploy applications efficiently
 * [Wallets](Wallets)

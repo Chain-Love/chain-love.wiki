@@ -4,7 +4,9 @@ Lists end‑user wallets (extension, mobile, desktop, hardware) that support thi
 
 ## Storage path
 
-`networks/<network_name>/wallet.csv`
+`networks/<network_name>/wallets.csv` - for [references](Provider-References-&-Offchain) and network-focused wallets
+`providers/wallets.csv` - for multi-chain wallets.
+`offchain/wallets.csv` - for chain-agnostic wallets.
 
 ## When to add
 

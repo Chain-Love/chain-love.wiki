@@ -4,7 +4,9 @@ Lists cross-chain bridges.
 
 ## Storage path
 
-`networks/<network_name>/bridge.csv`
+`networks/<network_name>/bridges.csv` - for [references](Provider-References-&-Offchain) and network-focused bridges
+`providers/bridges.csv` - for multi-chain bridges.
+`offchain/bridges.csv` - for chain-agnostic bridges.
 
 ## When to add
 

@@ -4,7 +4,9 @@ Lists oracle providers delivering on‑chain feeds/services for this chain (pric
 
 ## Storage path
 
-`networks/<network_name>/oracle.csv`
+`networks/<network_name>/oracles.csv` - for [references](Provider-References-&-Offchain) and network-focused oracles
+`providers/oracles.csv` - for multi-chain oracles.
+`offchain/oracles.csv` - for chain-agnostic oracles.
 
 ## When to add
 

@@ -4,7 +4,9 @@ Lists block explorers for this chain (Etherscan/Blockscout family or custom).
 
 ## Storage path
 
-`networks/<network_name>/explorer.csv`
+`networks/<network_name>/explorers.csv` - for [references](Provider-References-&-Offchain) and network-focused explorers
+`providers/explorers.csv` - for multi-chain explorers.
+`offchain/explorers.csv` - for chain-agnostic explorers.
 
 ## When to add
 

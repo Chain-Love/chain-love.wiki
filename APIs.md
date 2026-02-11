@@ -4,7 +4,9 @@ Lists managed API endpoints per provider and plan/node type.
 
 ## Storage path
 
-`networks/<network_name>/api.csv`
+`networks/<network_name>/apis.csv` - for [references](Provider-References-&-Offchain) and network-focused apis
+`providers/apis.csv` - for multi-chain apis.
+`offchain/apis.csv` - for chain-agnostic apis.
 
 ## When to add
 
@@ -113,8 +115,9 @@ Price per 1M requests (or CUs).
 
 ### `verifiedUptime`, `verifiedLatency`, `verifiedBlocksBehindAvg`
 
+Exists only in resulting JSONs.
 Used by the Chain.Love team to keep a history of verifired provider's performance, in accordance with [Whitepaper](https://chain-love.gitbook.io/chain-love-docs/whitepaper).
-Do not modify or populate this field manually.
+Can't be modified manually.
 
 ### `uptimeSla`
 

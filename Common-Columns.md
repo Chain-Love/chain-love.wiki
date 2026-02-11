@@ -31,6 +31,16 @@ Links to useful resources (website, docs, dashboards).
 * **Public** endpoints - `Send Requests` button with direct link.
 * **Enterprise** provers - `Contact Sales` button with contact form link.
 
+## `tag`
+
+Search tags.
+
+**Blank**: Yes
+
+**Format**: JSON list
+
+**Examples**: `["JavaScript","Testing"]`
+
 ## `starred`
 
 Marks whether a provider is featured.
@@ -124,4 +134,5 @@ Trial available.
 **Blank:** No
 
 **Format:** TRUE/FALSE
+
 

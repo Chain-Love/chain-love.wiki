@@ -4,7 +4,9 @@ Lists official/community **testnet** faucets for this chain.
 
 ## Storage path
 
-`networks/<network_name>/faucet.csv`
+`networks/<network_name>/faucets.csv` - for [references](Provider-References-&-Offchain) and network-focused faucets
+`providers/faucets.csv` - for multi-chain faucets.
+`offchain/faucets.csv` - for chain-agnostic faucets.
 
 ## When to add
 

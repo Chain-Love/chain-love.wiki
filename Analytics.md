@@ -4,7 +4,9 @@ Lists analytics providers that publish dashboards or APIs for chain metrics (e.g
 
 ## Storage path
 
-`networks/<network_name>/analytic.csv`
+`networks/<network_name>/analytics.csv` - for [references](Provider-References-&-Offchain) and network-focused analytics tools
+`providers/analytics.csv` - for multi-chain analytics tools.
+`offchain/analytics.csv` - for chain-agnostic analytics tools.
 
 ## When to add
 

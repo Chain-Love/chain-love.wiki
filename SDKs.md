@@ -4,12 +4,15 @@ Lists SDK, Frameworks and libraries used to build on this chain.
 
 ## Storage path
 
-`networks/<network_name>/sdk.csv`
+`networks/<network_name>/sdks.csv` - for [references](Provider-References-&-Offchain) and network-focused SDKs
+`providers/sdks.csv` - for multi-chain SDKs.
+`offchain/sdks.csv` - for chain-agnostic SDKs.
 
 ## When to add
 
 * SDK/Libraries/Frameworks are **directly** useful for building on this chain.
 * Docs/install links are public and maintained.
+* SDK is not marked anywhere as deprecated.
 
 ## Example
 ```
@@ -75,13 +78,7 @@ What programming language this entity is for?
 
 ### `tag`
 
-Search tags.
-
-**Blank**: Yes
-
-**Format**: JSON list
-
-**Examples**: `["Testing"]`
+Refer to [Common Columns](Common-Columns#tag).
 
 ### `description`
 
@@ -126,4 +123,6 @@ Refer to [Common Columns](Common-Columns#starred).
 
 ### `latestKnownVersion`, `latestKnownReleaseDate`, `maintainer` and `license`
 
-Fields reserved for automation scripts from Chain.Love team - will be automatically fetching this information from the action buttons link
+Exists only in resulting JSONs.
+Fields reserved for automation scripts from Chain.Love team - fetching this information from the action buttons link.
+Can't be modified manually.

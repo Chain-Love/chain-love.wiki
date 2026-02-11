@@ -5,7 +5,9 @@ Services (previously known as DevTools) serve as a "purgatory" for services that
 
 ## Storage path
 
-`networks/<network_name>/services.csv`
+`networks/<network_name>/services.csv` - for [references](Provider-References-&-Offchain) and network-focused services
+`providers/services.csv` - for multi-chain services.
+`offchain/services.csv` - for chain-agnostic services.
 
 ## When to add
 
@@ -109,13 +111,7 @@ Yes, it is pretty much clear, that Web3 is a finance-oriented technology in gene
 
 ### `tag`
 
-Search tags.
-
-**Blank**: Yes
-
-**Format**: JSON list
-
-**Examples**: `["JavaScript","Testing"]`
+Refer to [Common Columns](Common-Columns#tag).
 
 ### `price`
 
