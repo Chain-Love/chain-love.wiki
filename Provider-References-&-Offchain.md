@@ -14,7 +14,7 @@ This tells our tools to pull default values from the matching row in `providers/
 
 ## How to use offchain folder
 
-Any data you put in offchain folder will automatically be propagated on all the chains, which is useful for providers that are either offchains or "chain-insensitive".
+Any data you put in the `offchain` folder will automatically be propagated on all the ecosystems and chains in the Chain.Love, which is useful for providers that are either offchains or "chain-insensitive".
 
 ## Why this exists
 
@@ -22,7 +22,7 @@ To deduplicate provider data and keep it consistent across networks. You keep re
 
 ## What gets copied (and when)
 
-Chain.Love resulting databased is represented as a set of JSON files that are easily programmatically consumable. Each time a new commit reaches `main` branch, an automatic mechanisms converts all existing CSVs into JSON and places it into `json` branch. Automatic tools that are performing these operations exist in `json-tools` branch. 
+Chain.Love resulting database is represented as a set of JSON files that are easily programmatically consumable. Each time a new commit reaches `main` branch, an automatic mechanisms converts all existing CSVs into JSON and places it into `json` branch. Automatic tools that are performing these operations exist in `json-tools` branch. 
 When the script processes a network row with `!provider:...`, it merges data from the provider row (same category) into that network row with these rules:
 
 * **Never copied**: slug
