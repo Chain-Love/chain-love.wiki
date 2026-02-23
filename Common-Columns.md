@@ -56,17 +56,33 @@ Marks whether a provider is featured.
 
 ## `provider`
 
-Display name of the service provider.
+Display name of the provider company/organization.
 
 **Blank**: No
 
 **Format**: text
 
-**Examples**: `Dune Analytics`, `Messari`
+**Examples**: `QuickNode`, `Alchemy`, `Dune`
 
 **Tips**:
-* Use official name.
-* Same name across networks.
+* Use canonical official provider name.
+* Keep it consistent across all categories/files.
+* Do not put offer/product names here.
+
+## `offer`
+
+Offer name or offer reference for inheritance.
+
+**Blank**: No (except provider-only metadata tables)
+
+**Format**: text or `!offer:<slug>` reference
+
+**Examples**: `Growth`, `Bundler`, `!offer:quicknode-growth`
+
+**Tips**:
+* Use plain offer name in `references/offers/<category>.csv`.
+* Use `!offer:<slug>` in listings when inheriting from references.
+* Keep offer naming stable to avoid accidental duplicates.
 
 ## `chain`
 
@@ -82,7 +98,7 @@ Service target chain/scope.
 * Use common names like `mainnet`, `testnet`, `sepolia`.
 * Default to `mainnet`/`testnet` unless a chain name (e.g., `sepolia`) is more specific or widely used.
 * Do not put this in `""` (quotes) unless strictly necessary.
-* Always lowercase for `testnet` and `mainnet`, and preferrably lowercase for all the other entries, unless the chain name have to be written in upper or mixed case.
+* Always lowercase in all CSV files.
 
 ## `price`
 

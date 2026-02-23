@@ -4,9 +4,18 @@ This repository documents blockchain service providers (RPCs, wallets, explorers
 
 Each service type has its own table with predefined columns. Contributors should follow the rules for each table to keep the data consistent and accurate.
 
+The repository follows this model:
+
+`provider -> offer -> listing`
+
+- `references/providers/providers.csv` stores provider identity and metadata.
+- `references/offers/<category>.csv` stores canonical offers.
+- `listings/specific-networks/<network>/<category>.csv` stores network-specific listings.
+- `listings/all-networks/<category>.csv` stores listings propagated to all networks.
+
 ## How to Contribute
 
-1. Pick the correct table for your provider (e.g., if adding an RPC endpoint - use the `rpc.csv` table).
+1. Pick the correct category CSV (for example APIs, Wallets, Bridges).
 2. Read the [Style Guide](Style-Guide) for general guidelines.
 3. Read that table’s page for column definitions.
 4. Fill rows according to the rules.
@@ -19,7 +28,7 @@ Visit https://chain.love for human access and `json` branch of the repo for the 
 
 ### General Guides
 * [Style Guide](Style-Guide)
-* [Provider References & Offchain folder](Provider-References-&-Offchain)
+* [References Syntax](References-Syntax)
 * [Common Columns](Common-Columns)
 
 

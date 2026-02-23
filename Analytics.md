@@ -4,21 +4,20 @@ Lists analytics providers that publish dashboards or APIs for chain metrics (e.g
 
 ## Storage path
 
-`networks/<network_name>/analytics.csv` - for [references](Provider-References-&-Offchain) and network-focused analytics tools
-`providers/analytics.csv` - for multi-chain analytics tools.
-`offchain/analytics.csv` - for chain-agnostic analytics tools.
+`references/offers/analytics.csv` - canonical source for all new offers (including offers only exist one network).
+`listings/specific-networks/<network_name>/analytics.csv` - use `!offer:<slug>` references and only specify network-specific overrides when needed.
+`listings/all-networks/analytics.csv` - use for entries that should propagate to all network JSON outputs.
 
 ## When to add
-
-- Provider has **chain-specific dashboards or APIs**.
-- Exclude personal dashboards without provider backing.
+* Provider has **chain-specific dashboards or APIs**.
+* Exclude personal dashboards without provider backing.
 
 ## Example
 
 ```csv
-slug,provider,actionButtons,chain,dataSources,hasDashboard,availableApis,price,planName,planType,starred
+slug,provider,offer,actionButtons,chain,dataSources,hasDashboard,availableApis,price,planName,planType,starred
 algorand-metrics-dashboard-mainnet,Algorand,"[""[Dashboard](https://algorand.co/metrics)""]",mainnet,"[""Transactions"",""Network Metrics"",""Active Addresses"",""Block Data"",""Performance Metrics""]",TRUE,"[""Real-time Metrics API"",""Network Status API""]",$0,,Free,FALSE
-cryptoquant-mainnet,!provider:cryptoquant,"[""[Dashboard](https://cryptoquant.com/asset/algo/summary)""]",mainnet,,,,,,,
+cryptoquant-mainnet,,!offer:cryptoquant,"[""[Dashboard](https://cryptoquant.com/asset/algo/summary)""]",mainnet,,,,,,,
 ```
 
 ## Columns
