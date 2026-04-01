@@ -61,6 +61,16 @@ Dashboards exist and are accessible.
 
 **Examples**: `TRUE`, `FALSE`
 
+### `historicalData`
+
+Available historical data.
+
+**Blank**: Yes
+
+**Format**: text
+
+**Examples**: `3 years`, `5 weeks`, `Full`
+
 ### `availableApis`
 
 APIs available.
