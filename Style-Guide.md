@@ -2,7 +2,7 @@ These rules apply across all categories and columns. Avoid repeating them inside
 
 ## General Recommendations
 
-To visualize the entities relation, use the following structre:
+To visualize the entities relation, use the following structure:
 
 `provider -> offer -> listing`
 
@@ -26,9 +26,7 @@ Folder structure:
 - Keep each CSV A-Z sorted by `slug`.
 - For adding new columns or new categories, open a DBIP issue first.
 - Verify links and whether provider is supported on specific networks before submitting.
-- For most columns the Markdown is supported - can be 
-useful when it is necessary to provide specific links in 
-the text.
+- For most columns, Markdown is supported when you need emphasis or inline links in free-text fields (follow each category page for which columns apply).
 
 ## Link formatting
 
@@ -36,6 +34,7 @@ The link formatting is a bit tricky for now, as the offers are having support fo
 
 - In `references/providers/providers.csv`:
   - `website`, `docs` -> full URLs.
+  - `logoPath` -> image filename only (for example `alchemy.png`). Consumers prepend `references/providers/images/` when building URLs.
   - `x`, `github`, `discord`, `telegram`, `linkedin` -> value after domain only.
     - Example: `https://github.com/Chain-Love/chain-love` -> `Chain-Love/chain-love`.
 - In offer/listing CSVs (`actionButtons` column), use Markdown links:

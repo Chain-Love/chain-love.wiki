@@ -22,7 +22,7 @@ This tells the pipeline to find the row in `references/offers/<category>.csv` wh
 - `listings/specific-networks/<network>/<category>.csv`
 - `listings/all-networks/<category>.csv`
 
-The `offer` reference is category-scoped: an API listing references an API offer, a wallet listing references a wallet offer, etc.
+The `offer` reference is category-scoped: an API listing references an API offer, a wallet listing references a wallet offer, an MCP server listing references a row in `references/offers/mcpservers.csv`, etc.
 
 ## Why this exists
 

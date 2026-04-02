@@ -15,7 +15,7 @@ The repository follows this model:
 
 ## How to Contribute
 
-1. Pick the correct category CSV (for example APIs, Wallets, Bridges).
+1. Pick the correct category CSV (for example APIs, Wallets, Bridges, MCP Servers).
 2. Read the [Style Guide](Style-Guide) for general guidelines.
 3. Read that table’s page for column definitions.
 4. Fill rows according to the rules.
@@ -43,6 +43,7 @@ Visit https://chain.love for human access and `json` branch of the repo for the 
 * [Oracles](Oracles)
 * [RPC, Explorers and custom Web3 APIs](APIs) (According to [#333](https://github.com/Chain-Love/chain-love/pull/333) RPC & Indexing categories merged into API.)
 * [Everything related to security](Security) in web3
+* [MCP servers](MCP-Servers) — Model Context Protocol servers for Web3 tooling and AI clients
 * [On&Off-ramp solutions](Ramps)
 * [Platforms](Platforms) - suite of software tools, services, and infrastructure in one place, designed to enable developers to build, test, and deploy applications efficiently
 * [Wallets](Wallets)
