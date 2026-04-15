@@ -51,11 +51,11 @@ What kind of Web3 surface the MCP server primarily exposes.
 
 **Format**: text
 
-**Examples**: `apis`, `wallets`, `explorers`, `analytics`, `services`, `smart-contract`
+**Examples**: `apis`, `wallets`, `explorers`, `analytics`, `services`, `smart-contract`, `docs`
 
 **Tips**:
 
-* Pick the single best match. Documentation-only or developer-portal MCPs often use `services`.
+* Pick the single best match. Documentation-only - use `docs`, developer-portal - use `services`.
 * If the server wraps RPC or indexed APIs, use `apis`; block explorer data tools use `explorers`; oracle or market analytics use `analytics`, and so on.
 
 ### `hostingType`
