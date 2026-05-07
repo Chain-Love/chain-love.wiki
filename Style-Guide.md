@@ -10,7 +10,7 @@ Folder structure:
 - `listings/specific-networks/<network>/<category>.csv`: network-specific listings. Answers the question "On which networks may I get these services?"
 - `listings/all-networks/<category>.csv`: listings propagated to every network output. Does not answer a particular question, but helps to make database a bit more redundant - if offer is completely network-agnostic, it should be put here.
 
-<category> is one of many categories in Chain.Love database. Check [Chain.Love website](https://chain.love) to learn about data we provide and read about [categories definitions](https://github.com/Chain-Love/chain-love/wiki/Categories-definitions).
+`<category>` is one of many categories in Chain.Love database. Check [Chain.Love website](https://chain.love) to learn about data we provide and read about [categories definitions](https://github.com/Chain-Love/chain-love/wiki/Categories-definitions). New categories may be added via [a DBIP issue](https://github.com/Chain-Love/chain-love/issues/new?template=db_improvement_proposal.yml).
 
 ## General rules
 
