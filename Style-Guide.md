@@ -13,6 +13,7 @@ Folder structure:
 ## General rules
 
 - **Only actively maintained providers and offers are accepted.**
+- This repo is somewhat complicated. There is [a wizard](https://app.chain.love/contributor) that will simplify a contribution process for you tenfold. Use it as a starting point.
 - Add only data you are 100% sure about. If uncertain, leave blank or skip until verified.
 - Keep data useful for developers and researchers. Do not add decorative or redundant text.
 - Reuse existing wording where possible (for example security feature names) to keep filtering consistent.
