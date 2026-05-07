@@ -1,6 +1,4 @@
-These rules apply across all categories and columns. Avoid repeating them inside individual column definitions.
-
-## General Recommendations
+## Database structure
 
 To visualize the entities relation, use the following structure:
 
@@ -12,10 +10,11 @@ Folder structure:
 - `listings/specific-networks/<network>/<category>.csv`: network-specific listings. Answers the question "On which networks may I get these services?"
 - `listings/all-networks/<category>.csv`: listings propagated to every network output. Does not answer a particular question, but helps to make database a bit more redundant - if offer is completely network-agnostic, it should be put here.
 
-## General recommendations
+## General rules
 
-- Keep data useful for developers and researchers. Do not add decorative or redundant text.
+- **Only actively maintained providers and offers are accepted.**
 - Add only data you are 100% sure about. If uncertain, leave blank or skip until verified.
+- Keep data useful for developers and researchers. Do not add decorative or redundant text.
 - Reuse existing wording where possible (for example security feature names) to keep filtering consistent.
 - Keep provider identity and offer identity separated:
   - `provider` = who provides the service.
