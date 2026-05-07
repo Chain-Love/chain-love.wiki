@@ -24,7 +24,7 @@ Folder structure:
 - Avoid duplicating information across columns.
 - Avoid adding tools that are in deprecated, archived state or have not been updated for over a year.
 - Keep each CSV A-Z sorted by `slug`.
-- For adding new columns or new categories, open a DBIP issue first.
+- For adding new columns or new categories, open [a DBIP issue](https://github.com/Chain-Love/chain-love/issues/new?template=db_improvement_proposal.yml) first.
 - Verify links and whether provider is supported on specific networks before submitting.
 - For most columns, Markdown is supported when you need emphasis or inline links in free-text fields (follow each category page for which columns apply).
 
