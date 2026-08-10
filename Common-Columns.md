@@ -122,8 +122,9 @@ Plan/tier category according to Chain.Love's classification.
 
 **Format**: text
 
-**Examples**: 
-- `Free` - no payments needed;
+**Examples**:
+- `Public`  - no payments or registration needed;
+- `Free` - no payments needed, but you need to register;
 - `One-time payment` - pay once, use forever, "lifetime license";
 - `Dedicated` - pay monthly, not depending on usage;
 - `Pay-As-You-Go` - your payment depends on your usage and does not require you to change plan when usage spikes;
