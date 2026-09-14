@@ -13,9 +13,9 @@ Lists managed API endpoints per provider and plan/node type.
 
 ## Example
 ```csv
-slug,provider,offer,actionButtons,planName,planType,historicalData,apiType,technology,chain,accessPrice,queryPrice,verifiedUptime,verifiedLatency,verifiedBlocksBehindAvg,uptimeSla,bandwidthSla,blocksBehindSla,supportSla,starred,trial,availableApis,limitations,securityImprovements,monitoringAndAnalytics,regions,additionalFeatures,address
-algorand-mainnet-indexer,Algorand,"[""[Website](https://dev.algorand.co/nodes/installation/indexer-installation/#_top)"",""[Docs](https://developer.algorand.org/docs/get-details/indexer/)""]",,Free,Archive,Indexed Data,Algorand Indexer,mainnet,$0,$0(self-hosted open-source),,,,,,,,FALSE,FALSE,"[""REST API""]",,"[""Secure API keys"",""Encrypted endpoints""]","[""Real-time logging with SDKs""]","[""Global""]","[""Network agnostic (supports MainNet/TestNet/BetaNet)"",""Efficient data retrieval"",""Requires a separate binary download""]",null
-blockdaemon-mainnet-dedicated,,!offer:blockdaemon-dedicated-recent-state,"[""[Website](https://www.blockdaemon.com/protocols/algorand)"",""[Docs](https://docs.blockdaemon.com/docs/algorand)""]",,,,,Algorand REST,mainnet,,,,,,,,,,,,,,,,,,
+slug,provider,offer,actionButtons,planName,planType,historicalData,apiType,technology,chain,accessPrice,queryPrice,starred,trial,availableApis,limitations,securityImprovements,monitoringAndAnalytics,regions,additionalFeatures,address,tag,uptimeSla,blocksBehindSla,bandwidthSla,supportSla
+algorand-mainnet-indexer,Algorand,,"[""[Website](https://dev.algorand.co/nodes/installation/indexer-installation/#_top)"",""[Docs](https://developer.algorand.org/docs/get-details/indexer/)""]",Free,Archive,Indexed Data,Algorand Indexer,,mainnet,$0,$0(self-hosted open-source),FALSE,FALSE,"[""REST API""]","[""Requires a separate binary download""]","[""Secure API keys"",""Encrypted endpoints""]","[""Real-time logging with SDKs""]","[""Global""]","[""Network agnostic (supports MainNet/TestNet/BetaNet)"",""Efficient data retrieval""]",null,,,,,
+blockdaemon-mainnet-dedicated,,!offer:blockdaemon-dedicated-recent-state,"[""[Website](https://www.blockdaemon.com/protocols/algorand)"",""[Docs](https://docs.blockdaemon.com/docs/algorand)""]",,,,,Algorand REST,mainnet,,,,,,,,,,,,,,,,
 ```
 ## Columns
 ### `slug`
@@ -67,10 +67,6 @@ Price per 1M requests (or CUs).
 **Examples:** `$0`, `$0.40/1M CUs`
 **Tips**:
 * Specify unit if not per request (e.g., CUs).
-### `verifiedUptime`, `verifiedLatency`, `verifiedBlocksBehindAvg`
-Exists only in resulting JSONs.
-Used by the Chain.Love team to keep a history of verifired provider's performance, in accordance with [Whitepaper](https://chain-love.gitbook.io/chain-love-docs/whitepaper).
-Can't be modified manually.
 ### `uptimeSla`
 Stated uptime guarantee.
 **Blank:** Yes
