@@ -22,7 +22,23 @@ The repository follows this model:
 5. Submit a PR.
 
 ## How to Consume
-Visit https://chain.love for human access and `json` branch of the repo for the API-based access.
+
+Visit [chain.love](https://chain.love/) for human access.
+
+For programmatic access, use the repository's
+[GitHub Releases](https://github.com/Chain-Love/chain-love/releases).
+Releases contain generated network-specific datasets in multiple formats:
+
+- `<network>.json` — JSON dataset
+- `<network>-ndjson.tar.gz` — compressed NDJSON dataset
+- `<network>.db.tar.gz` — compressed SQLite database
+
+To always download the most recent version of an asset, use GitHub's
+`releases/latest/download` URL. For example:
+
+`https://github.com/Chain-Love/chain-love/releases/latest/download/algorand.json`
+
+Replace `algorand` with the desired network slug.
 
 ## Navigation
 
