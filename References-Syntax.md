@@ -44,4 +44,6 @@ Writing null (the word) is not treated as blank during the
 copy step, so it will not inherit the provider value. If 
 you want to inherit from the provider, leave the cell empty
 
+For JSON-list fields such as SDK [`dependencies`](SDKs#dependencies), lists are replaced, not merged. A blank listing cell inherits the canonical list; `[]` replaces it with an empty list. For SDK dependencies, use `[]` only for a verified absence of prerequisites and keep overrides only for verified network-specific differences.
+
 Provider metadata is maintained separately in `references/providers/providers.csv` and connected through normalized provider names.

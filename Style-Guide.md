@@ -50,6 +50,7 @@ The link formatting is a bit tricky for now, as the offers are having support fo
 ## JSON columns
 
 - Always validate JSON with [jsonformatter.org](https://jsonformatter.org/).
+- For SDK `dependencies`, follow the [SDK-specific definition](SDKs#dependencies): only verified, direct package/module prerequisites users must install or supply separately, with identifiers only and no versions. Do not copy full manifests. Canonical blank means unverified; `[]` means verified none; a blank referenced listing inherits its canonical value.
 
 ## Common abbreviations
 
