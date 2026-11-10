@@ -80,66 +80,16 @@ Refer to [Common Columns](Common-Columns#trial).
 Refer to [Common Columns](Common-Columns#starred).
 ### `dependencies`
 
-Direct, required package/module prerequisites that the SDK user must install or supply separately for the use represented by this row. This is a discovery aid, not a complete dependency manifest or a compatibility matrix.
+Required peer dependencies and direct package/module prerequisites that users must provide separately, verified against official setup documentation or required peer declarations.
 
-**Blank**: Yes. In a canonical offer, blank means prerequisites have not been verified. In a referenced listing, blank inherits the canonical value.
+**Blank**: Yes  
+**Format**: JSON list of unique package/module identifiers.
 
-**Format**: JSON list of unique, non-empty package/module identifiers, without versions, version ranges, release tags, URLs or explanatory text. Preserve the official identifier, including npm scopes, Maven coordinates and Go module paths. Do not remove digits that are part of the identifier (for example the `/v2` in a Go module path).
+- Use identifiers only, without versions, ranges, release tags or URLs — including when upstream specifies a minimum version.
+- Exclude internal runtime dependencies, transitive dependencies, dev/test/build dependencies and unrelated optional integrations. Required peers remain eligible even if installed automatically.
+- Leave blank if unverified; use `[]` only for verified absence of prerequisites. In listings, blank inherits the canonical value.
 
-**Examples** (identifiers only; not claims about a particular SDK): `["@solana/web3.js", "viem"]`, `["org.web3j:core"]`, `["github.com/example/module/v2"]`.
-
-#### What to include
-
-- Only prerequisites explicitly required by official installation/setup documentation or non-optional peer declarations for the row's documented use. Required peers describe the consuming project's host requirements and remain eligible even if a package manager installs them automatically (for example [npm v7 and later](https://docs.npmjs.com/cli/v11/configuring-npm/package-json#peerdependencies)). Check optional-peer metadata before including a peer.
-- A directly required package that the user must provide separately, even if that package is not Web3-specific. A runtime manifest entry alone does not establish that separate installation is required.
-- For a row explicitly representing a particular integration, only the prerequisites required for that integration. Do not mix prerequisites from unrelated optional features into a general SDK row.
-
-#### What to exclude
-
-- Internal runtime dependencies installed automatically with the SDK that require no separate user action. Required peers remain eligible as explained above.
-- Transitive dependencies, development/test/build dependencies, and optional dependencies or integrations outside the row's documented use.
-- Copies of complete `package.json`, lockfile, `go.mod`, or other manifest dependency lists without verifying the scope above. A declaration being direct does not by itself make it eligible.
-- The SDK package itself, install commands, platform/runtime version requirements, and prose. Keep setup details in official documentation.
-
-#### Versions and evidence
-
-Do not enter a latest, exact, pinned or minimum version, a range, or a release tag in this field, even when upstream publishes a requirement. For example, an upstream requirement `peer-lib >=2 <3` is stored as `"peer-lib"` only if it meets the inclusion rule. Do not replace the full range with `2`: that loses the upper bound and can misstate compatibility.
-
-Link to the official installation/compatibility documentation from `actionButtons` within its existing two-button limit. Cite the specific documentation or manifest used as evidence in the PR, including its release/tag/commit when applicable. A newer upstream release alone is not a reason to reject a PR or refresh versionless identifiers; update the list when verified prerequisite identities or their relevance change.
-
-This field remains manually maintained. Full manifests and version constraints, if needed in future, require a separately designed automation-owned representation tied to a specific SDK release; do not add them to `dependencies` or manually populate the reserved release metadata fields below.
-
-#### Empty values and overrides
-
-- Canonical blank: not verified or unknown. Do not guess a list or use `TBD` or the literal `null` as a substitute.
-- `[]`: verified that there are no prerequisites under this definition. An empty runtime dependency list alone does not establish this; check required peers and official setup requirements too.
-- Listing blank: inherit from the referenced offer. A non-blank list, including `[]`, replaces the entire inherited list; lists are not merged. Use an override only for a verified network-specific difference, with evidence. Remove redundant overrides.
-
-See [Merge behavior](References-Syntax#merge-behavior).
-
-#### Example of applying the rule
-
-Suppose official setup documentation requires users to install `@scope/peer` and `peer-lib` separately, with compatibility requirements `^1.5.0` and `>=2 <3`. The SDK also installs an internal helper automatically and has a test runner as a development dependency. The correct value is:
-
-```json
-["@scope/peer", "peer-lib"]
-```
-
-The same cell escaped for CSV is:
-
-```csv
-"[""@scope/peer"",""peer-lib""]"
-```
-
-Exclude the helper and test runner. Keep the full compatibility requirements in the linked upstream documentation, not in this field.
-
-#### Dependency migration plan
-
-1. Inventory all non-blank `dependencies` cells in `references/offers/sdks.csv`, `listings/all-networks/sdks.csv` and every network's `sdks.csv`. Record the file, slug, old value, official evidence and proposed disposition for each row. Search overlapping open PRs before preparing data changes.
-2. Review each list against official setup documentation and required peer declarations. Keep only eligible, verified identifiers and remove their version syntax; preserve identifier components such as scopes and Go `/v2` paths. Remove ineligible entries, not just their versions. Resolve aliases, platform conditions and optional features from sources rather than by blind string splitting. Leave canonical cells blank if the prerequisites cannot be verified; use `[]` only for verified absence. Explain cleared values in the migration PR.
-3. Edit canonical offers first, then inspect all consuming listings for stale or redundant overrides. Keep only justified network-specific differences and verify the final hydrated list; do not copy canonical lists into every listing.
-4. Align the Wiki, contributor/agent instructions, PR checklist and `json-tools` column/schema descriptions. Initially enforce the new rule in review for new or changed dependency cells, including open PRs; unrelated edits do not need to migrate legacy cells. Any future automated check must distinguish identifiers from version syntax and must not block all contributions on existing legacy values. Enable a repository-wide hard check only after migration. Format checks cannot prove that a package is a separately installed prerequisite.
-5. Migrate in reviewable batches with sources and per-row dispositions. Run `validate_csv.py`, `csv_to_json.py` and `validate.py` from `json-tools`; compare hydrated outputs before and after, confirming that only intended dependency values change and reserved metadata stays untouched. A migration is complete only after every inventoried row is accounted for and no noncompliant dependency overrides remain.
+**Example**: if setup requires `peer-lib >=2 <3` and `@scope/peer ^1.5`, write `["peer-lib", "@scope/peer"]`. Keep compatibility requirements in the linked official documentation.
 
 ### `latestKnownVersion`, `latestKnownReleaseDate`, `maintainer` and `license`
 Exists only in resulting JSONs.
