@@ -133,6 +133,8 @@ Plan/tier category according to Chain.Love's classification.
 
 **Tips**:
 * Pick from example plans; if none match, choose closest or submit [DBIP (Database Improvement Proposal) issue](https://github.com/Chain-Love/chain-love/issues) to propose adding new option.
+* `planType` is the pricing classification; `planName` is the provider-defined name. Determine the classification from the offering, not from its slug or the presence of the word "Enterprise" in its name.
+* For global placement of a general Enterprise proposal, follow the [Style Guide placement policy](Style-Guide#global-and-network-specific-placement).
 
 ## `planName`
 

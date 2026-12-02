@@ -30,7 +30,7 @@ Offer references reduce duplication and keep data consistent:
 
 - reusable defaults live once in `references/offers`.
 - per-network overrides stay in `listings/specific-networks`.
-- all-network records live in `listings/all-networks` and are propagated to every network output.
+- all-network records live in `listings/all-networks` and are propagated to every network output under the [Style Guide placement policy](Style-Guide#global-and-network-specific-placement).
 
 ## Merge behavior
 
@@ -45,5 +45,7 @@ copy step, so it will not inherit the provider value. If
 you want to inherit from the provider, leave the cell empty
 
 For JSON-list fields such as SDK [`dependencies`](SDKs#dependencies), lists are replaced, not merged. A blank listing cell inherits the canonical list; `[]` replaces it with an empty list. For SDK dependencies, use `[]` only for a verified absence of prerequisites and keep overrides only for verified network-specific differences.
+
+A specific-network row overrides its referenced canonical offer, not an all-networks listing. The current converter rejects the same `!offer:<slug>` and `chain` combination in both scopes. For consolidation criteria, follow the [Style Guide](Style-Guide#consolidating-general-proposals).
 
 Provider metadata is maintained separately in `references/providers/providers.csv` and connected through normalized provider names.

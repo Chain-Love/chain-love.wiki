@@ -9,7 +9,11 @@ Lists managed API endpoints per provider and plan/node type.
 `listings/all-networks/apis.csv` - use for entries that should propagate to all network JSON outputs.
 
 ## When to add
-* Provider exposes a stable API for this chain.
+
+- For a network-specific deployment, verify that the provider exposes a stable API on the listed network/chain pair using first-party documentation.
+- For a genuinely chain-agnostic API or a general Enterprise proposal, follow the [Style Guide placement policy](Style-Guide#global-and-network-specific-placement).
+
+For API capability claims, verify `technology`, `historicalData`, `availableApis` and any stated limits or SLAs for the deployment being described. Inheriting those fields from a global Enterprise proposal does not verify them for each expanded network. Applicability validation must respect the general Enterprise exception defined in the Style Guide.
 
 ## Example
 ```csv
